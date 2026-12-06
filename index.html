@@ -2,7 +2,14 @@
 <html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#131218" id="themeColor">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bandle(a)">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <title>Bandle(a)</title>
 <meta name="description" content="Name the song from as few layers as you can: drums first, then bass, instruments and vocals.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23131218'/%3E%3Crect x='6' y='14' width='4' height='10' rx='1' fill='%23f2b441'/%3E%3Crect x='12' y='8' width='4' height='16' rx='1' fill='%23ef6f5e'/%3E%3Crect x='18' y='11' width='4' height='13' rx='1' fill='%234fc3b0'/%3E%3Crect x='24' y='17' width='3' height='7' rx='1' fill='%23a78bfa'/%3E%3C/svg%3E">
@@ -160,6 +167,17 @@
     -webkit-font-smoothing: antialiased; transition: background-color .3s, color .3s;
   }
   .wrap { max-width: 49rem; margin: 0 auto; padding: 1.75rem 1.25rem 3.5rem; }
+  @supports (padding: max(0px)) {  /* keep clear of the notch and rounded corners when the page fills the screen */
+    .wrap { padding-left: max(1.25rem, env(safe-area-inset-left)); padding-right: max(1.25rem, env(safe-area-inset-right)); }
+  }
+  /* "add to home screen" card on phones */
+  .installcard { display: flex; align-items: center; gap: .75rem; margin: -.5rem 0 1.75rem; padding: .875rem .875rem .875rem 1rem;
+    border: 1px solid var(--line); border-radius: .875rem; background: var(--panel); }
+  .installcard .itext { flex: 1; min-width: 0; }
+  .installcard b { display: block; }
+  .installcard .status { margin: .25rem 0 0; font: .875rem/1.4 inherit; font-family: inherit; }
+  .installcard .btn { padding: .625rem 1rem; }
+  .installcard .iconbtn { width: 2rem; height: 2rem; border: 0; background: none; font-size: 1.25rem; line-height: 1; }
   .wrap.wide { max-width: 76rem; }
   header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
   .brand { display: flex; align-items: center; gap: .75rem; min-width: 0; }
@@ -536,6 +554,11 @@
 
   <section id="start">
     <p class="lede" id="lede"></p>
+    <div class="installcard" id="installCard" hidden>
+      <div class="itext"><b>Put Bandle(a) on your home screen</b><p class="status" id="installHow"></p></div>
+      <button class="btn primary" id="installBtn" hidden>Install</button>
+      <button class="iconbtn" id="installClose" title="Not now" aria-label="Not now">×</button>
+    </div>
 
     <div class="opt">
       <h2>Game</h2>
@@ -1446,9 +1469,10 @@ function applyLook() {
   document.documentElement.dataset.mode = ['freak', 'akul', 'desi'].includes(m) ? m : '';  // the modes with their own look
   $('modeTag').hidden = m === 'normal';
   $('modeTag').textContent = ({ akul: 'Akul mode', freak: 'Freak mode', desi: 'Desi mode' })[m] ?? modeName(m);
+  $('themeColor').content = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || '#131218';
   if ((m === 'desi' || prefs.theme === 'desi') && !document.getElementById('desiFont')) {  // the title font, fetched only if the Desi look is used
     document.head.append(Object.assign(document.createElement('link'),
-      { id: 'desiFont', rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Yatra+One&display=swap' }));
+      { id: 'desiFont', rel: 'stylesheet', crossOrigin: 'anonymous', href: 'https://fonts.googleapis.com/css2?family=Yatra+One&display=swap' }));
   }
   if (round) renderLanes();
 }
@@ -1803,10 +1827,42 @@ addEventListener('keydown', e => {
 });
 addEventListener('resize', () => round && renderLanes());
 
+/* ---------- installable app ----------
+   sw.js caches the page so it opens like an app and works offline. On phones the start screen offers to put
+   it on the home screen: an Install button where the browser supports one (Android), otherwise how to do it
+   from the Share menu (iPhone). Dismissing the card hides it for good. */
+const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+let installEvent = null;
+function renderInstall() {
+  const show = !standalone && matchMedia('(pointer: coarse)').matches && !store.get('installHidden', false) && (!!installEvent || isIOS);
+  $('installCard').hidden = !show;
+  if (!show) return;
+  $('installBtn').hidden = !installEvent;
+  $('installHow').textContent = installEvent
+    ? 'It opens full screen like an app, and keeps your stats and settings.'
+    : 'Tap the Share button, then "Add to Home Screen". It opens full screen and keeps your data for good (stats from this browser don\'t move over).';
+}
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvent = e; renderInstall(); });
+addEventListener('appinstalled', () => { installEvent = null; store.set('installHidden', true); renderInstall(); });
+$('installBtn').onclick = async () => {
+  if (!installEvent) return;
+  installEvent.prompt();
+  const { outcome } = await installEvent.userChoice.catch(() => ({}));
+  if (outcome === 'accepted') store.set('installHidden', true);
+  installEvent = null; renderInstall();
+};
+$('installClose').onclick = () => { store.set('installHidden', true); renderInstall(); };
+if ('serviceWorker' in navigator && isSecureContext) {
+  addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(err => console.warn('Offline support unavailable', err)));
+}
+// An installed app asks to keep its storage (the model, stats) from being cleared when space runs low.
+if (standalone) navigator.storage?.persist?.().catch(() => {});
+
 /* ---------- password gate, then start ---------- */
 function boot() {
   $('gate').hidden = true; $('app').hidden = false;
-  renderStart();
+  renderStart(); renderInstall();
   try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}  // iPhone: play even with the silent switch on
   if (!SONGS.length) setStatus('songs.js is missing or empty — run: python3 build_songs.py', true);
 }

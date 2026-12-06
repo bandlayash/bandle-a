@@ -27,6 +27,12 @@ The model takes 7.8 seconds of audio per pass. `worker.js` covers a 30-second pr
 
 Splitting a song takes a few seconds with WebGPU (current Chrome, Edge or Safari). Without WebGPU, or on a phone whose GPU can't hold the model, it falls back to the CPU: it still works, but each song takes longer, and the start screen says so. To stay within phone memory, the game only prepares the current song and the next one, and if a phone resets its GPU (for example after switching apps) the model is rebuilt and the song retried.
 
+## Install it on a phone
+
+The site is an installable web app. On a phone the start screen offers to put it on the home screen: an Install button on Android, or on iPhone, Share → Add to Home Screen. Installed, it opens full screen with its own icon, opens without a connection, and asks the phone to keep its storage. On iPhone that matters: Safari clears a site's saved data after 7 days without a visit, but a home-screen app keeps it. An iPhone home-screen app has its own storage, so stats from Safari don't carry over, and the Layers model is downloaded again the first time it's used.
+
+`sw.js` (the service worker) fetches the page fresh whenever there is a connection, so a new version shows on the next launch. It serves the song list, worker and audio-engine scripts from its cache and refreshes them in the background. It never stores song previews or artwork; the model stays in the cache `worker.js` already keeps.
+
 ## Run it locally
 
 Any static file server works:
@@ -44,7 +50,7 @@ The site is plain static files with relative paths, so it works from a repositor
 1. Push this folder to a GitHub repository.
 2. In the repository, open Settings → Pages, set the source to "Deploy from a branch", and choose `main` and `/ (root)`.
 
-To embed it in another site, copy `index.html`, `worker.js` and `songs.js` into any folder that is served over HTTPS.
+To embed it in another site, copy `index.html`, `worker.js`, `songs.js`, `sw.js`, `manifest.webmanifest` and `icons/` into any folder that is served over HTTPS.
 
 ## Change the songs
 
@@ -67,6 +73,8 @@ Themes are the `PACKS` list near the top of the script in `index.html`. A theme 
 | `songs.js` | Generated song pool |
 | `songs.txt` | The song list you edit |
 | `build_songs.py` | Rebuilds `songs.js` from `songs.txt` (Python 3, needs `curl`) |
+| `sw.js` | Service worker: offline launch and caching for the installed app |
+| `manifest.webmanifest`, `icons/` | App name, colours and home-screen icons |
 
 ## A note on the music
 
