@@ -2,8 +2,9 @@
 # The artist name is what the on/off chips on the start screen use.
 # Add "| 2016" at the end to fix a release year Apple gets wrong, or "| Rap" to fix a genre
 # (Rap, R&B, Pop, House/EDM or Rock) when Apple files a song under its album's genre.
-# Tags put a song in a special mode: #freak (Freak genre), #akul (secret Akul mode).
-# An artist whose songs are all tagged gets no chip; they only appear in those modes.
+# Tags put a song in a special mode: #freak (Freak genre), #akul (secret Akul mode), #desi (Desi mode).
+# An artist whose songs are all #freak or #akul gets no chip; they only appear in those modes.
+# #desi songs also appear under their artist's chip and the Desi genre; Desi-only artists start switched off.
 # After editing, run:  python3 build_songs.py
 
 Drake - God's Plan
@@ -823,3 +824,2469 @@ The Weeknd - Tell Your Friends #akul
 The Weeknd - Sacrifice #akul
 The Weeknd - Die For You #akul
 The Weeknd - I Feel It Coming #akul
+
+# ---- More from the artists above ----
+
+Drake - Marvins Room
+Drake - Forever
+Drake - Energy
+Drake - Know Yourself
+Drake - Worst Behavior
+Drake - Too Good
+Drake - Wants and Needs
+Drake - Way 2 Sexy
+Drake - Knife Talk
+Drake - Sticky
+Drake - First Person Shooter
+Drake - Back to Back
+Drake - HYFR
+Drake - The Motto
+
+The Weeknd - Pray for Me
+The Weeknd - In Your Eyes
+The Weeknd - I Was Never There
+The Weeknd - Creepin'
+The Weeknd - Less Than Zero
+The Weeknd - Dancing in the Flames
+The Weeknd - São Paulo
+The Weeknd - Cry for Me
+The Weeknd - Moth to a Flame
+
+Taylor Swift - You Need to Calm Down
+Taylor Swift - Don't Blame Me
+Taylor Swift - exile
+Taylor Swift - Mine
+Taylor Swift - Our Song
+Taylor Swift - Enchanted
+Taylor Swift - ME!
+
+Rihanna - Shut Up and Drive
+Rihanna - Pour It Up
+Rihanna - What's My Name?
+Rihanna - Hate That I Love You
+Rihanna - Unfaithful
+Rihanna - Man Down
+Rihanna - Cheers (Drink to That)
+Rihanna - Breakin' Dishes
+Rihanna - Sex with Me
+Rihanna - Lift Me Up
+
+Bruno Mars - Die With a Smile
+Bruno Mars - Gorilla
+Bruno Mars - Chunky
+Bruno Mars - Nothin' on You
+Bruno Mars - Wake Up in the Sky
+Bruno Mars - Fat Juicy & Wet
+Bruno Mars - Perm
+Bruno Mars - Skate
+
+Lady Gaga - Paparazzi
+Lady Gaga - Do What U Want
+Lady Gaga - Disease
+Lady Gaga - Marry the Night
+Lady Gaga - Monster
+Lady Gaga - G.U.Y.
+Lady Gaga - Americano
+Lady Gaga - Hold My Hand
+
+Travis Scott - 3500
+Travis Scott - MAFIA
+Travis Scott - TOPIA TWINS
+Travis Scott - 4X4
+Travis Scott - Mamacita
+Travis Scott - beibs in the trap
+Travis Scott - through the late night
+Travis Scott - Nightcrawler
+
+Calvin Harris - We Found Love
+Calvin Harris - Feels
+Calvin Harris - Slide
+Calvin Harris - Blessings
+Calvin Harris - Let's Go
+Calvin Harris - Pray to God
+Calvin Harris - Rollin
+Calvin Harris - Heatstroke
+Calvin Harris - Potion
+Calvin Harris - Stay With Me
+Calvin Harris - I'm Not Alone
+Calvin Harris - We'll Be Coming Back
+
+Maroon 5 - Harder to Breathe
+Maroon 5 - Cold
+Maroon 5 - Lucky Strike
+Maroon 5 - Wait
+Maroon 5 - Beautiful Mistakes
+Maroon 5 - This Summer
+Maroon 5 - Never Gonna Leave This Bed
+Maroon 5 - Give a Little More
+Maroon 5 - Makes Me Wonder
+Maroon 5 - It Was Always You
+Maroon 5 - If I Never See Your Face Again
+
+Metro Boomin - Like That
+Metro Boomin - We Still Don't Trust You
+Metro Boomin - Ghostface Killers
+Metro Boomin - 10 Freaky Girls
+Metro Boomin - Feel the Fiyaaaah
+Metro Boomin - Hummingbird
+
+SZA - Normal Girl
+SZA - Supermodel
+SZA - Ghost in the Machine
+SZA - Seek & Destroy
+SZA - Used
+SZA - Crybaby
+SZA - Drive
+SZA - Hit Different
+SZA - Doves in the Wind
+SZA - Prom
+SZA - Go Gina
+SZA - Special
+SZA - F2F
+SZA - Conceited
+
+Future - Mask Off
+Future - Turn On the Lights
+Future - King's Dead
+Future - Fuck Up Some Commas
+Future - Wicked
+Future - Love You Better
+Future - I'M DAT N****
+Future - KEEP IT BURNIN
+Future - Jumpin on a Jet
+Future - First Off
+Future - Move That Dope
+Future - Same Damn Time
+Future - Tony Montana
+Future - Young Metro
+
+Juice WRLD - Armed and Dangerous
+Juice WRLD - Hate Me
+Juice WRLD - Let Me Know (I Wonder Why Freestyle)
+Juice WRLD - Empty Out Your Pockets
+Juice WRLD - Roses
+Juice WRLD - Bad Boy
+Juice WRLD - Hide
+Juice WRLD - Cigarettes
+Juice WRLD - Flaws and Sins
+Juice WRLD - Maze
+Juice WRLD - Tell Me U Luv Me
+Juice WRLD - Burn
+Juice WRLD - Wandered to LA
+Juice WRLD - Girl of My Dreams
+
+Gunna - fukumean
+Gunna - Banking on Me
+Gunna - Drip or Drown
+Gunna - Sold Out Dates
+Gunna - Oh Okay
+Gunna - Top Off
+Gunna - Who You Foolin
+Gunna - One Call
+Gunna - BLINDFOLD
+Gunna - TOP FLOOR
+Gunna - 25k jacket
+Gunna - poochie gown
+Gunna - livin wild
+
+Don Toliver - After Party
+Don Toliver - Glock
+Don Toliver - Deep in the Water
+Don Toliver - Ice Age
+Don Toliver - Hardstone National Anthem
+Don Toliver - Can't Feel My Legs
+Don Toliver - Wasted
+Don Toliver - Had Enough
+Don Toliver - Euphoria
+Don Toliver - Xscape
+Don Toliver - Swangin' on Westheimer
+Don Toliver - No Pole
+Don Toliver - Embarrassed
+Don Toliver - Slow Motion
+
+Lil Baby - Drip Too Hard
+Lil Baby - Freestyle
+Lil Baby - My Dawg
+Lil Baby - Southside
+Lil Baby - Out the Mud
+Lil Baby - Time
+Lil Baby - Heatin Up
+Lil Baby - Grace
+Lil Baby - Commercial
+Lil Baby - No Sucker
+Lil Baby - Social Distancing
+Lil Baby - All In
+Lil Baby - Humble
+Lil Baby - Catch the Sun
+
+Ken Carson - Singapore
+Ken Carson - Green Room
+Ken Carson - Me N My Kup
+Ken Carson - mewtwo
+Ken Carson - Overtime
+Ken Carson - Lord of Chaos
+Ken Carson - blakk rokkstar
+Ken Carson - trap jump
+Ken Carson - run + ran
+Ken Carson - The End
+Ken Carson - Go
+Ken Carson - Shoot
+Ken Carson - Swag Overload
+Ken Carson - RICK OWENS
+
+Kanye West - Ni**as in Paris
+Kanye West - All Falls Down
+Kanye West - Ghost Town
+Kanye West - Devil in a New Dress
+Kanye West - I Love It
+Kanye West - CARNIVAL
+Kanye West - FourFiveSeconds
+Kanye West - Slow Jamz
+Kanye West - Heard 'Em Say
+Kanye West - Diamonds from Sierra Leone
+Kanye West - Amazing
+Kanye West - Paranoid
+Kanye West - Dark Fantasy
+Kanye West - Clique
+
+Kid Cudi - Just What I Am
+Kid Cudi - Sad People
+Kid Cudi - THE SCOTTS
+Kid Cudi - Stars in the Sky
+Kid Cudi - Enter Galactic (Love Connection Part I)
+Kid Cudi - Cudi Zone
+Kid Cudi - Heart of a Lion
+Kid Cudi - Alive
+Kid Cudi - REVOFEV
+Kid Cudi - GHOST!
+Kid Cudi - Mojo So Dope
+Kid Cudi - Sky Might Fall
+Kid Cudi - Simple As...
+
+Kendrick Lamar - All the Stars
+Kendrick Lamar - Pray for Me
+Kendrick Lamar - King's Dead
+Kendrick Lamar - A.D.H.D
+Kendrick Lamar - PRIDE.
+Kendrick Lamar - peekaboo
+Kendrick Lamar - family ties
+Kendrick Lamar - reincarnated
+Kendrick Lamar - dodger blue
+Kendrick Lamar - hey now
+Kendrick Lamar - wacced out murals
+Kendrick Lamar - Like That
+Kendrick Lamar - ELEMENT.
+Kendrick Lamar - FEEL.
+
+Destroy Lonely - FAKENGGAS
+Destroy Lonely - came in wit
+Destroy Lonely - ONTHETABLE
+Destroy Lonely - SOARIN
+Destroy Lonely - NEVEREVER
+Destroy Lonely - raver
+Destroy Lonely - new new
+Destroy Lonely - chris paul
+Destroy Lonely - fly sht
+Destroy Lonely - OTW
+Destroy Lonely - LOVE HURTS
+Destroy Lonely - In The Air
+Destroy Lonely - Turn Your Phone Off
+Destroy Lonely - THRILL
+
+Lil Tecca - Molly Girl
+Lil Tecca - Bossanova
+Lil Tecca - Royal Rumble
+Lil Tecca - Dolly
+Lil Tecca - Need Me
+Lil Tecca - TEC
+Lil Tecca - HVN ON EARTH
+Lil Tecca - On Your Own
+Lil Tecca - LOT OF ME
+Lil Tecca - BAD TIME
+Lil Tecca - Amigo
+Lil Tecca - Our Time
+Lil Tecca - Dead or Alive
+Lil Tecca - NUMBER 2
+
+Lil Uzi Vert - Ps & Qs
+Lil Uzi Vert - Top
+Lil Uzi Vert - Seven Million
+Lil Uzi Vert - Baby Pluto
+Lil Uzi Vert - Lo Mein
+Lil Uzi Vert - Silly Watch
+Lil Uzi Vert - POP
+Lil Uzi Vert - Bean (Kobe)
+Lil Uzi Vert - Yessirskiii
+Lil Uzi Vert - Lotus
+Lil Uzi Vert - Prices
+Lil Uzi Vert - Homecoming
+Lil Uzi Vert - Flooded the Face
+Lil Uzi Vert - Aye
+
+Playboi Carti - Lookin
+Playboi Carti - Let It Go
+Playboi Carti - New Choppa
+Playboi Carti - dothatshit!
+Playboi Carti - Flex
+Playboi Carti - Yah Mean
+Playboi Carti - Half & Half
+Playboi Carti - Lean 4 Real
+Playboi Carti - Old Money
+Playboi Carti - Love Hurts
+Playboi Carti - Poke It Out
+Playboi Carti - Home (KOD)
+Playboi Carti - Foreign
+Playboi Carti - Pull Up
+
+Yeat - Turban
+Yeat - Dub
+Yeat - U Could Tëll
+Yeat - Bëttr 0ff
+Yeat - No morë talk
+Yeat - Stand On It
+Yeat - ILUV
+Yeat - COMË N GO
+Yeat - As We Speak
+Yeat - Mad bout that
+Yeat - On tha linë
+Yeat - Nun id change
+Yeat - Back home
+Yeat - Systëm
+
+Nicki Minaj - Swalla
+Nicki Minaj - MotorSport
+Nicki Minaj - Va Va Voom
+Nicki Minaj - High School
+Nicki Minaj - The Night Is Still Young
+Nicki Minaj - Right By My Side
+Nicki Minaj - Check It Out
+Nicki Minaj - TROLLZ
+Nicki Minaj - Tusa
+Nicki Minaj - Bed
+Nicki Minaj - Good Form
+Nicki Minaj - MEGATRON
+Nicki Minaj - Everybody
+Nicki Minaj - Pink Friday Girls
+
+Bryson Tiller - Been That Way
+Bryson Tiller - Overtime
+Bryson Tiller - 502 Come Up
+Bryson Tiller - Ten Nine Fourteen
+Bryson Tiller - The Sequence
+Bryson Tiller - Open Interlude
+Bryson Tiller - For However Long
+Bryson Tiller - No Longer Friends
+Bryson Tiller - Get Mine
+Bryson Tiller - You Got It
+Bryson Tiller - Sorrows
+Bryson Tiller - Calypso
+Bryson Tiller - Could've Been
+
+DJ Khaled - I'm So Hood
+DJ Khaled - We Takin' Over
+DJ Khaled - Out Here Grindin
+DJ Khaled - Welcome to My Hood
+DJ Khaled - No New Friends
+DJ Khaled - How Many Times
+DJ Khaled - I Got the Keys
+DJ Khaled - Do You Mind
+DJ Khaled - To the Max
+DJ Khaled - Just Us
+DJ Khaled - You Stay
+DJ Khaled - Wish Wish
+DJ Khaled - Jealous
+DJ Khaled - EVERY CHANCE I GET
+
+LUCKI - 4 The Betta
+LUCKI - New Drank
+LUCKI - Kylie!!!
+LUCKI - Been A Minute
+LUCKI - Life Mocks Art
+LUCKI - Biggavel
+LUCKI - Unlimited
+LUCKI - Heavy On My Heart
+LUCKI - Tarantino
+LUCKI - Widebody
+LUCKI - Peach Dream
+LUCKI - DROUGHTSKI
+
+David Guetta - She Wolf (Falling to Pieces)
+David Guetta - Bad
+David Guetta - This One's for You
+David Guetta - Flames
+David Guetta - Don't Leave Me Alone
+David Guetta - Say My Name
+David Guetta - Like I Do
+David Guetta - Stay (Don't Go Away)
+David Guetta - Heartbreak Anthem
+David Guetta - Remember
+David Guetta - Crazy What Love Can Do
+David Guetta - I Don't Wanna Wait
+David Guetta - Love Is Gone
+David Guetta - The World Is Mine
+
+Sexyy Red - Hellcats SRTs
+Sexyy Red - Bow Bow Bow (F My Baby Mama)
+Sexyy Red - I'm the Shit
+Sexyy Red - Hood Rats
+Sexyy Red - Sticky
+Sexyy Red - WHATCHU KNO ABOUT ME
+Sexyy Red - Fat Juicy & Wet
+Sexyy Red - Hang Wit a Bad Bitch
+Sexyy Red - Awesome Jawsome
+Sexyy Red - TTG (Go)
+Sexyy Red - Nachos
+Sexyy Red - Female Gucci Mane
+
+Cardi B - Like What (Freestyle)
+Cardi B - Outside
+Cardi B - Imaginary Playerz
+Cardi B - Please Me
+Cardi B - MotorSport
+Cardi B - Get Up 10
+Cardi B - Bickenhead
+Cardi B - Money Bag
+Cardi B - She Bad
+Cardi B - Best Life
+Cardi B - I Do
+Cardi B - Writing on the Wall
+Cardi B - South of the Border
+
+Megan Thee Stallion - Pressurelicious
+Megan Thee Stallion - Cobra
+Megan Thee Stallion - Wanna Be
+Megan Thee Stallion - Otaku Hot Girl
+Megan Thee Stallion - Bigger in Texas
+Megan Thee Stallion - Neva Play
+Megan Thee Stallion - Whenever
+Megan Thee Stallion - Lover Girl
+Megan Thee Stallion - Freak Nasty
+Megan Thee Stallion - Simon Says
+Megan Thee Stallion - Ride or Die
+Megan Thee Stallion - B.I.T.C.H.
+Megan Thee Stallion - Hit My Phone
+Megan Thee Stallion - Circles
+
+Fetty Wap - Make You Feel Good
+Fetty Wap - Jugg
+Fetty Wap - D.A.M.
+Fetty Wap - Time
+Fetty Wap - Boomin
+Fetty Wap - How We Do Things
+Fetty Wap - I Wonder
+Fetty Wap - No Days Off
+Fetty Wap - Rock My Chain
+Fetty Wap - Rewind
+Fetty Wap - Different Now
+Fetty Wap - Like a Star
+Fetty Wap - With You
+Fetty Wap - Flip Phone
+
+Pitbull - DJ Got Us Fallin' in Love
+Pitbull - I Like It
+Pitbull - Dance Again
+Pitbull - The Anthem
+Pitbull - Culo
+Pitbull - Go Girl
+Pitbull - Shake Señora
+Pitbull - Bon Bon
+Pitbull - Wild Wild Love
+Pitbull - We Are One (Ole Ola)
+Pitbull - Fun
+Pitbull - Messin' Around
+Pitbull - Greenlight
+Pitbull - Options
+
+Britney Spears - Criminal
+Britney Spears - I Wanna Go
+Britney Spears - Break the Ice
+Britney Spears - Overprotected
+Britney Spears - Born to Make You Happy
+Britney Spears - Outrageous
+Britney Spears - Pretty Girls
+Britney Spears - Me Against the Music
+Britney Spears - (You Drive Me) Crazy
+Britney Spears - Ooh La La
+Britney Spears - Make Me...
+Britney Spears - Slumber Party
+Britney Spears - Mind Your Business
+Britney Spears - I'm Not a Girl, Not Yet a Woman
+
+Pop Smoke - War
+Pop Smoke - Foreigner
+Pop Smoke - Sweetheart
+Pop Smoke - PTSD
+Pop Smoke - Meet the Woo
+Pop Smoke - Hawk Em
+Pop Smoke - Better Have Your Gun
+Pop Smoke - Scenario
+Pop Smoke - Feeling
+Pop Smoke - MPR
+Pop Smoke - Flexin'
+Pop Smoke - Get Back
+Pop Smoke - Armed n Dangerous
+Pop Smoke - Like Me
+
+Camila Cabello - I Have Questions
+Camila Cabello - She Loves Control
+Camila Cabello - Into It
+Camila Cabello - All These Years
+Camila Cabello - Inside Out
+Camila Cabello - Something's Gotta Give
+Camila Cabello - In the Dark
+Camila Cabello - OMG
+Camila Cabello - Hey Ma
+Camila Cabello - Know No Better
+Camila Cabello - Find U Again
+Camila Cabello - Cry for Me
+Camila Cabello - Should've Said It
+
+# ---- New artists (underground rap, EDM) ----
+
+OsamaSon - Made Sum Plans
+OsamaSon - Freestyle
+OsamaSon - Habits
+OsamaSon - Worldwide
+OsamaSon - Pop
+OsamaSon - Misfits!
+OsamaSon - Get Away
+OsamaSon - ik what you did last summer
+OsamaSon - cts-v
+OsamaSon - Congrats
+OsamaSon - Kills
+OsamaSon - Addicted
+OsamaSon - withdrawals
+OsamaSon - off that!
+OsamaSon - Worst Part
+OsamaSon - Troops
+
+Glokk40Spaz - Home Alone
+Glokk40Spaz - Nun 4 No Schmuck
+Glokk40Spaz - Backdoor
+Glokk40Spaz - Bad Man
+Glokk40Spaz - Turbo
+Glokk40Spaz - I Choose Violence
+Glokk40Spaz - Fuck Sum
+Glokk40Spaz - Thug's In My House
+Glokk40Spaz - SAMSON
+Glokk40Spaz - Get Wicked
+Glokk40Spaz - Mind Blown
+Glokk40Spaz - Minion
+Glokk40Spaz - Zodiac
+Glokk40Spaz - ADHD
+Glokk40Spaz - PESO
+Glokk40Spaz - Movie
+
+NAV - Myself
+NAV - Some Way
+NAV - Call Me
+NAV - Champion
+NAV - Wanted You
+NAV - Freshman List
+NAV - Tap
+NAV - Price on My Head
+NAV - Turks
+NAV - Know Me
+NAV - Faith
+NAV - Tussin
+NAV - Good for It
+NAV - Up
+NAV - Young Wheezy
+NAV - Never Sleep
+NAV - Don't Need Friends
+NAV - Habits
+NAV - Lemonade
+NAV - Minute
+
+Nettspend - Nothing like uuu
+Nettspend - 6weeks
+Nettspend - you ready?
+Nettspend - same language
+Nettspend - Get Guap
+Nettspend - Shut Up
+Nettspend - masked up
+Nettspend - paris hilton
+
+Che - I'm So Geeked
+Che - DIOR LEOPARD
+Che - BA$$
+Che - ON FLEEK
+Che - Promoting Violence
+Che - MANNEQUIN
+Che - BOSSUPPPP
+Che - RIRI
+
+Lazer Dim 700 - Rich in Rome
+Lazer Dim 700 - BLAMMER
+Lazer Dim 700 - Reason To Burn You
+Lazer Dim 700 - Jokery
+Lazer Dim 700 - need space to think
+Lazer Dim 700 - Murderman
+Lazer Dim 700 - Not My Fam
+
+2hollis - poster boy
+2hollis - Daisy
+2hollis - FORFEIT
+2hollis - flash
+2hollis - Spring
+2hollis - two bad
+2hollis - crush
+2hollis - jeans
+
+Homixide Gang - Puttem On
+Homixide Gang - SSN
+Homixide Gang - BBY GRL
+Homixide Gang - NoEvi
+Homixide Gang - 'DAMN'
+
+Summrs - Marble Floors
+Summrs - GO2WORK
+Summrs - put out fye
+Summrs - FREEZER
+Summrs - bfo2
+Summrs - Let You Go
+Summrs - CABERNET TALKS
+
+Cochise - Tell Em
+Cochise - POCKET ROCKET
+Cochise - Hatchback
+Cochise - COOK UP
+Cochise - YOSHIMITSU
+Cochise - 4AM
+Cochise - MICHELIN
+Cochise - JEWELER
+
+SoFaygo - CASHOUT
+SoFaygo - Knock Knock
+SoFaygo - GROW
+SoFaygo - Precision
+SoFaygo - Hell Yeah
+SoFaygo - OUTSIDE
+SoFaygo - BANKROLLS
+SoFaygo - Matrix
+
+Avicii - Wake Me Up
+Avicii - Levels
+Avicii - Hey Brother
+Avicii - The Nights
+Avicii - Waiting for Love
+Avicii - Addicted to You
+Avicii - I Could Be the One
+Avicii - Without You
+Avicii - Lonely Together
+Avicii - SOS
+Avicii - You Make Me
+Avicii - Silhouettes
+Avicii - Fade Into Darkness
+Avicii - Broken Arrows
+Avicii - Heaven
+
+Swedish House Mafia - Don't You Worry Child
+Swedish House Mafia - Save the World
+Swedish House Mafia - One (Your Name)
+Swedish House Mafia - Miami 2 Ibiza
+Swedish House Mafia - Greyhound
+Swedish House Mafia - Antidote
+Swedish House Mafia - Moth to a Flame
+Swedish House Mafia - Heaven Takes You Home
+Swedish House Mafia - Lioness
+Swedish House Mafia - Redlight
+Swedish House Mafia - It Gets Better
+Swedish House Mafia - Lifetime
+
+Zedd - Clarity
+Zedd - Stay
+Zedd - The Middle
+Zedd - Stay the Night
+Zedd - Break Free
+Zedd - Beautiful Now
+Zedd - I Want You to Know
+Zedd - Spectrum
+Zedd - Happy Now
+Zedd - Get Low
+Zedd - 365
+Zedd - Starving
+Zedd - Find You
+Zedd - Candyman
+Zedd - Good Thing
+Zedd - Papercut
+
+Skrillex - Bangarang
+Skrillex - Scary Monsters and Nice Sprites
+Skrillex - First of the Year (Equinox)
+Skrillex - Make It Bun Dem
+Skrillex - Where Are Ü Now
+Skrillex - Kyoto
+Skrillex - Rock n Roll (Will Take You to the Mountain)
+Skrillex - Summit
+Skrillex - Recess
+Skrillex - Purple Lamborghini
+Skrillex - Rumble
+Skrillex - Leave Me Like This
+Skrillex - Butterflies
+Skrillex - In Da Getto
+Skrillex - RATATA
+Skrillex - Take Ü There
+
+Martin Garrix - Animals
+Martin Garrix - In the Name of Love
+Martin Garrix - Scared to Be Lonely
+Martin Garrix - There for You
+Martin Garrix - Summer Days
+Martin Garrix - High on Life
+Martin Garrix - Ocean
+Martin Garrix - Tremor
+Martin Garrix - Don't Look Down
+Martin Garrix - Forbidden Voices
+Martin Garrix - Wizard
+Martin Garrix - Gold Skies
+Martin Garrix - Virus (How About Now)
+Martin Garrix - Like I Do
+Martin Garrix - Pizza
+Martin Garrix - Used to Love
+Martin Garrix - No Sleep
+Martin Garrix - Follow
+
+Kygo - Firestone
+Kygo - Stole the Show
+Kygo - It Ain't Me
+Kygo - Higher Love
+Kygo - Stay
+Kygo - Here for You
+Kygo - Stargazing
+Kygo - First Time
+Kygo - Kids in Love
+Kygo - Remind Me to Forget
+Kygo - Born to Be Yours
+Kygo - Happy Now
+Kygo - Carry On
+Kygo - Think About You
+Kygo - Like It Is
+Kygo - Lose Somebody
+Kygo - What's Love Got to Do with It
+Kygo - Love Me Now
+
+The Chainsmokers - Closer
+The Chainsmokers - Something Just Like This
+The Chainsmokers - Don't Let Me Down
+The Chainsmokers - Roses
+The Chainsmokers - Paris
+The Chainsmokers - SELFIE
+The Chainsmokers - Takeaway
+The Chainsmokers - Who Do You Love
+The Chainsmokers - Call You Mine
+The Chainsmokers - This Feeling
+The Chainsmokers - Sick Boy
+The Chainsmokers - Everybody Hates Me
+The Chainsmokers - Side Effects
+The Chainsmokers - All We Know
+The Chainsmokers - Setting Fires
+The Chainsmokers - Inside Out
+The Chainsmokers - Until You Were Gone
+The Chainsmokers - Kanye
+
+Marshmello - Alone
+Marshmello - Happier
+Marshmello - Silence
+Marshmello - Wolves
+Marshmello - FRIENDS
+Marshmello - Here With Me
+Marshmello - One Thing Right
+Marshmello - Leave Before You Love Me
+Marshmello - Be Kind
+Marshmello - Miles On It
+Marshmello - Spotlight
+Marshmello - Project Dreams
+Marshmello - Everyday
+Marshmello - Stars
+Marshmello - Summer
+Marshmello - Moving On
+Marshmello - Find Me
+Marshmello - Keep It Mello
+
+Major Lazer - Lean On
+Major Lazer - Cold Water
+Major Lazer - Light It Up
+Major Lazer - Powerful
+Major Lazer - Run Up
+Major Lazer - Know No Better
+Major Lazer - Watch Out for This (Bumaye)
+Major Lazer - Get Free
+Major Lazer - Bubble Butt
+Major Lazer - Que Calor
+Major Lazer - Pon de Floor
+Major Lazer - Be Together
+Major Lazer - Too Original
+Major Lazer - Night Riders
+Major Lazer - Particula
+Major Lazer - Sua Cara
+Major Lazer - Tied Up
+Major Lazer - Blow That Smoke
+
+DJ Snake - Turn Down for What
+DJ Snake - Let Me Love You
+DJ Snake - Taki Taki
+DJ Snake - Middle
+DJ Snake - You Know You Like It
+DJ Snake - Get Low
+DJ Snake - Magenta Riddim
+DJ Snake - Loco Contigo
+DJ Snake - A Different Way
+DJ Snake - The Half
+DJ Snake - Talk
+DJ Snake - Propaganda
+DJ Snake - Broken Summer
+DJ Snake - Enzo
+DJ Snake - Fuego
+DJ Snake - Selfish Love
+DJ Snake - Disco Maghreb
+DJ Snake - SG
+
+Tiësto - Red Lights
+Tiësto - Wasted
+Tiësto - The Business
+Tiësto - The Motto
+Tiësto - Jackie Chan
+Tiësto - Secrets
+Tiësto - Split (Only U)
+Tiësto - Don't Be Shy
+Tiësto - 10:35
+Tiësto - Lay Low
+Tiësto - Ritual
+Tiësto - Adagio for Strings
+Tiësto - Traffic
+Tiësto - Lethal Industry
+Tiësto - Elements of Life
+Tiësto - Love Comes Again
+Tiësto - In the Dark
+Tiësto - Just Be
+
+deadmau5 - Ghosts 'n' Stuff
+deadmau5 - Strobe
+deadmau5 - I Remember
+deadmau5 - Raise Your Weapon
+deadmau5 - Some Chords
+deadmau5 - The Veldt
+deadmau5 - Professional Griefers
+deadmau5 - Sofi Needs a Ladder
+deadmau5 - Faxing Berlin
+deadmau5 - Not Exactly
+deadmau5 - Brazil (2nd Edit)
+deadmau5 - Move for Me
+deadmau5 - Animal Rights
+deadmau5 - Bad Selection
+deadmau5 - Channel 42
+deadmau5 - Avaritia
+deadmau5 - Phantoms Can't Hang
+
+# ---- Desi mode ----
+
+A.R. Rahman - Jai Ho #desi
+A.R. Rahman - Dil Se Re #desi
+A.R. Rahman - Kun Faya Kun #desi
+A.R. Rahman - Tum Tak #desi
+A.R. Rahman - Nadaan Parinde #desi
+A.R. Rahman - Tere Bina #desi
+A.R. Rahman - Jashn-E-Bahaaraa #desi
+A.R. Rahman - Khwaja Mere Khwaja #desi
+A.R. Rahman - Maa Tujhe Salaam #desi
+A.R. Rahman - Urvasi Urvasi #desi
+A.R. Rahman - Rang De Basanti #desi
+A.R. Rahman - Masakali #desi
+A.R. Rahman - Enna Sona #desi
+A.R. Rahman - Param Sundari #desi
+A.R. Rahman - Hosanna #desi
+A.R. Rahman - Munbe Vaa #desi
+A.R. Rahman - O Saya #desi
+A.R. Rahman - Luka Chuppi #desi
+A.R. Rahman - Saathiya #desi
+A.R. Rahman - Barso Re #desi
+A.R. Rahman - Mayya Mayya #desi
+
+Arijit Singh - Tum Hi Ho #desi
+Arijit Singh - Channa Mereya #desi
+Arijit Singh - Kesariya #desi
+Arijit Singh - Ae Dil Hai Mushkil #desi
+Arijit Singh - Gerua #desi
+Arijit Singh - Raabta #desi
+Arijit Singh - Phir Bhi Tumko Chaahunga #desi
+Arijit Singh - Hawayein #desi
+Arijit Singh - Shayad #desi
+Arijit Singh - Tera Yaar Hoon Main #desi
+Arijit Singh - Apna Bana Le #desi
+Arijit Singh - Kabira #desi
+Arijit Singh - Ilahi #desi
+Arijit Singh - Zaalima #desi
+Arijit Singh - Nashe Si Chadh Gayi #desi
+Arijit Singh - Khairiyat #desi
+Arijit Singh - Tujhe Kitna Chahne Lage #desi
+Arijit Singh - Ve Kamleya #desi
+Arijit Singh - Satranga #desi
+Arijit Singh - O Maahi #desi
+Arijit Singh - Heeriye #desi
+Arijit Singh - Phir Aur Kya Chahiye #desi
+Arijit Singh - Chaleya #desi
+Arijit Singh - Jhoome Jo Pathaan #desi
+Arijit Singh - Kalank #desi
+Arijit Singh - Soch Na Sake #desi
+Arijit Singh - Sanam Re #desi
+Arijit Singh - Janam Janam #desi
+Arijit Singh - Muskurane #desi
+Arijit Singh - Laal Ishq #desi
+
+Devi Sri Prasad - Oo Antava Oo Oo Antava #desi
+Devi Sri Prasad - Saami Saami #desi
+Devi Sri Prasad - Srivalli #desi
+Devi Sri Prasad - Daakko Daakko Meka #desi
+Devi Sri Prasad - Eyy Bidda Idhi Naa Adda #desi
+Devi Sri Prasad - Ringa Ringa #desi
+Devi Sri Prasad - Seeti Maar #desi
+Devi Sri Prasad - Dhinka Chika #desi
+Devi Sri Prasad - My Love Is Gone #desi
+Devi Sri Prasad - Yentha Sakkagunnave #desi
+Devi Sri Prasad - Daddy Mummy #desi
+Devi Sri Prasad - Nee Kannu Neeli Samudram #desi
+
+Pritam - Tum Se Hi #desi
+Pritam - Tu Jaane Na #desi
+Pritam - Pee Loon #desi
+Pritam - Badtameez Dil #desi
+Pritam - Balam Pichkari #desi
+Pritam - Subhanallah #desi
+Pritam - In Dino #desi
+Pritam - Selfie Le Le Re #desi
+Pritam - Ullu Ka Pattha #desi
+Pritam - Galti Se Mistake #desi
+Pritam - Tum Hi Ho Bandhu #desi
+Pritam - Kabira #desi
+Pritam - Ilahi #desi
+
+Shreya Ghoshal - Teri Ore #desi
+Shreya Ghoshal - Deewani Mastani #desi
+Shreya Ghoshal - Nagada Sang Dhol #desi
+Shreya Ghoshal - Pinga #desi
+Shreya Ghoshal - Mohe Rang Do Laal #desi
+Shreya Ghoshal - Ghoomar #desi
+Shreya Ghoshal - Chikni Chameli #desi
+Shreya Ghoshal - Ooh La La #desi
+Shreya Ghoshal - Saans #desi
+Shreya Ghoshal - Manwa Laage #desi
+Shreya Ghoshal - Tujh Mein Rab Dikhta Hai #desi
+
+Atif Aslam - Tera Hone Laga Hoon #desi
+Atif Aslam - Pehli Nazar Mein #desi
+Atif Aslam - Tu Jaane Na #desi
+Atif Aslam - Jeene Laga Hoon #desi
+Atif Aslam - Dil Diyan Gallan #desi
+Atif Aslam - Tere Sang Yaara #desi
+Atif Aslam - Pehli Dafa #desi
+Atif Aslam - Woh Lamhe Woh Baatein #desi
+Atif Aslam - Aadat #desi
+Atif Aslam - Tajdar-E-Haram #desi
+Atif Aslam - Piya O Re Piya #desi
+Atif Aslam - Main Rang Sharbaton Ka #desi
+Atif Aslam - Be Intehaan #desi
+Atif Aslam - Jeena Jeena #desi
+
+Anirudh Ravichander - Why This Kolaveri Di #desi
+Anirudh Ravichander - Arabic Kuthu #desi
+Anirudh Ravichander - Vaathi Coming #desi
+Anirudh Ravichander - Hukum #desi
+Anirudh Ravichander - Kaavaalaa #desi
+Anirudh Ravichander - Naa Ready #desi
+Anirudh Ravichander - Chaleya #desi
+Anirudh Ravichander - Zinda Banda #desi
+Anirudh Ravichander - Badass #desi
+Anirudh Ravichander - Bloody Sweet #desi
+Anirudh Ravichander - Once Upon a Time #desi
+Anirudh Ravichander - Pathala Pathala #desi
+Anirudh Ravichander - Jalabulajangu #desi
+Anirudh Ravichander - Private Party #desi
+
+Sonu Nigam - Kal Ho Naa Ho #desi
+Sonu Nigam - Abhi Mujh Mein Kahin #desi
+Sonu Nigam - Suraj Hua Maddham #desi
+Sonu Nigam - Main Agar Kahoon #desi
+Sonu Nigam - Sandese Aate Hai #desi
+Sonu Nigam - Bole Chudiyan #desi
+Sonu Nigam - Do Pal #desi
+Sonu Nigam - Tumse Milke Dil Ka #desi
+Sonu Nigam - Mere Haath Mein #desi
+Sonu Nigam - Main Hoon Na #desi
+Sonu Nigam - Yeh Dil Deewana #desi
+Sonu Nigam - Zoobi Doobi #desi
+
+Badshah - DJ Waley Babu #desi
+Badshah - Kala Chashma #desi
+Badshah - Genda Phool #desi
+Badshah - Paagal #desi
+Badshah - Mercy #desi
+Badshah - Kar Gayi Chull #desi
+Badshah - Abhi Toh Party Shuru Hui Hai #desi
+Badshah - Saturday Saturday #desi
+Badshah - Proper Patola #desi
+Badshah - She Move It Like #desi
+Badshah - Jugnu #desi
+Badshah - Tareefan #desi
+Badshah - Garmi #desi
+Badshah - Wakhra Swag #desi
+
+Diljit Dosanjh - Lover #desi
+Diljit Dosanjh - G.O.A.T. #desi
+Diljit Dosanjh - Do You Know #desi
+Diljit Dosanjh - 5 Taara #desi
+Diljit Dosanjh - Laembadgini #desi
+Diljit Dosanjh - Born to Shine #desi
+Diljit Dosanjh - Clash #desi
+Diljit Dosanjh - Vibe #desi
+Diljit Dosanjh - Kinni Kinni #desi
+Diljit Dosanjh - Lemonade #desi
+Diljit Dosanjh - Case #desi
+Diljit Dosanjh - Hass Hass #desi
+Diljit Dosanjh - Ikk Kudi #desi
+Diljit Dosanjh - Black & White #desi
+
+AP Dhillon - Brown Munde #desi
+AP Dhillon - Excuses #desi
+AP Dhillon - Insane #desi
+AP Dhillon - Desires #desi
+AP Dhillon - With You #desi
+AP Dhillon - Summer High #desi
+AP Dhillon - Ma Belle #desi
+AP Dhillon - Dil Nu #desi
+AP Dhillon - Arrogant #desi
+AP Dhillon - Toxic #desi
+AP Dhillon - Fake #desi
+AP Dhillon - Saada Pyaar #desi
+AP Dhillon - True Stories #desi
+AP Dhillon - Old Money #desi
+
+Sidhu Moose Wala - 295 #desi
+Sidhu Moose Wala - So High #desi
+Sidhu Moose Wala - Same Beef #desi
+Sidhu Moose Wala - The Last Ride #desi
+Sidhu Moose Wala - Legend #desi
+Sidhu Moose Wala - Old Skool #desi
+Sidhu Moose Wala - Bambiha Bole #desi
+Sidhu Moose Wala - Levels #desi
+Sidhu Moose Wala - Dollar #desi
+Sidhu Moose Wala - Tochan #desi
+Sidhu Moose Wala - Just Listen #desi
+Sidhu Moose Wala - Brown Shortie #desi
+Sidhu Moose Wala - GOAT #desi
+
+Karan Aujla - Softly #desi
+Karan Aujla - Tauba Tauba #desi
+Karan Aujla - 52 Bars #desi
+Karan Aujla - Winning Speech #desi
+Karan Aujla - On Top #desi
+Karan Aujla - Chitta Kurta #desi
+Karan Aujla - Don't Look #desi
+Karan Aujla - Jee Ni Lagda #desi
+Karan Aujla - Admirin' You #desi
+Karan Aujla - Try Me #desi
+Karan Aujla - Bachke Bachke #desi
+Karan Aujla - Take It Easy #desi
+
+Yo Yo Honey Singh - Blue Eyes #desi
+Yo Yo Honey Singh - Desi Kalakaar #desi
+Yo Yo Honey Singh - Love Dose #desi
+Yo Yo Honey Singh - Lungi Dance #desi
+Yo Yo Honey Singh - High Heels #desi
+Yo Yo Honey Singh - Party All Night #desi
+Yo Yo Honey Singh - Sunny Sunny #desi
+Yo Yo Honey Singh - Chaar Botal Vodka #desi
+Yo Yo Honey Singh - Dheere Dheere #desi
+Yo Yo Honey Singh - Aankhon Aankhon #desi
+Yo Yo Honey Singh - Birthday Bash #desi
+
+Vishal-Shekhar - Ghungroo #desi
+Vishal-Shekhar - Jai Jai Shivshankar #desi
+Vishal-Shekhar - Nashe Si Chadh Gayi #desi
+Vishal-Shekhar - Bang Bang #desi
+Vishal-Shekhar - Tu Meri #desi
+Vishal-Shekhar - Sheila Ki Jawani #desi
+
+Sid Sriram - Samajavaragamana #desi
+Sid Sriram - Inkem Inkem Inkem Kaavaale #desi
+Sid Sriram - Srivalli #desi
+Sid Sriram - Maruvaarthai #desi
+Sid Sriram - Kannaana Kanney #desi
+Sid Sriram - Adiye #desi
+Sid Sriram - Thalli Pogathey #desi
+Sid Sriram - Undiporaadhey #desi
+Sid Sriram - Maate Vinadhuga #desi
+Sid Sriram - Kadalalle #desi
+Sid Sriram - Kalaavathi #desi
+Sid Sriram - Manasa Manasa #desi
+
+KK - Tadap Tadap #desi
+KK - Yaaron #desi
+KK - Khuda Jaane #desi
+KK - Zara Sa #desi
+KK - Dil Ibaadat #desi
+KK - Tu Hi Meri Shab Hai #desi
+KK - Alvida #desi
+KK - Beete Lamhein #desi
+KK - Labon Ko #desi
+KK - Tu Jo Mila #desi
+KK - Sach Keh Raha Hai #desi
+
+M.M. Keeravani - Naatu Naatu #desi
+M.M. Keeravani - Dosti #desi
+M.M. Keeravani - Komuram Bheemudo #desi
+M.M. Keeravani - Etthara Jenda #desi
+
+Thaman S - Kurchi Madathapetti #desi
+Thaman S - Dum Masala #desi
+Thaman S - Thee Thalapathy #desi
+Thaman S - Jai Balayya #desi
+
+Sachet Tandon - Bekhayali #desi
+Sachet Tandon - Mere Sohneya #desi
+Sachet Tandon - Maiyya Mainu #desi
+Sachet Tandon - Malang Sajna #desi
+Sachet Tandon - Pal Pal Dil Ke Paas #desi
+Sachet Tandon - Ram Siya Ram #desi
+Sachet Tandon - Chura Liya #desi
+
+Vishal Mishra - Pehle Bhi Main #desi
+Vishal Mishra - Kaise Hua #desi
+Vishal Mishra - Jaan Ban Gaye #desi
+Vishal Mishra - Manjha #desi
+Vishal Mishra - Aaj Bhi #desi
+Vishal Mishra - Naacho Naacho #desi
+Vishal Mishra - Janiye #desi
+Vishal Mishra - Zihaal e Miskin #desi
+Vishal Mishra - Roya Jab Tu #desi
+
+B Praak - Mann Bharryaa 2.0 #desi
+B Praak - Filhall #desi
+B Praak - Teri Mitti #desi
+B Praak - Kya Loge Tum #desi
+B Praak - Pachtaoge #desi
+B Praak - Ranjha #desi
+B Praak - Baarish Ki Jaaye #desi
+B Praak - Dil Tod Ke #desi
+B Praak - Yaar Ka Sataya Hua Hai #desi
+B Praak - Mann Bharrya #desi
+B Praak - Saari Duniya Jalaa Denge #desi
+B Praak - Masstaani #desi
+
+Jubin Nautiyal - Raataan Lambiyan #desi
+Jubin Nautiyal - Lut Gaye #desi
+Jubin Nautiyal - Tum Hi Aana #desi
+Jubin Nautiyal - Humnava Mere #desi
+Jubin Nautiyal - Kaabil Hoon #desi
+Jubin Nautiyal - Tujhe Kitna Chahein Aur Hum #desi
+Jubin Nautiyal - Meri Aashiqui #desi
+Jubin Nautiyal - Bewafa Tera Masoom Chehra #desi
+Jubin Nautiyal - Dil Galti Kar Baitha Hai #desi
+Jubin Nautiyal - Barsaat Ki Dhun #desi
+Jubin Nautiyal - Akh Lad Jaave #desi
+Jubin Nautiyal - Kinna Sona #desi
+Jubin Nautiyal - Mast Nazron Se #desi
+
+Neha Kakkar - Dilbar #desi
+Neha Kakkar - Aankh Marey #desi
+Neha Kakkar - O Saki Saki #desi
+Neha Kakkar - Kala Chashma #desi
+Neha Kakkar - Garmi #desi
+Neha Kakkar - Mile Ho Tum #desi
+Neha Kakkar - Coca Cola #desi
+Neha Kakkar - Nikle Currant #desi
+Neha Kakkar - Kar Gayi Chull #desi
+Neha Kakkar - London Thumakda #desi
+Neha Kakkar - Manali Trance #desi
+Neha Kakkar - Sunny Sunny #desi
+Neha Kakkar - Second Hand Jawaani #desi
+
+Guru Randhawa - Lahore #desi
+Guru Randhawa - High Rated Gabru #desi
+Guru Randhawa - Suit Suit #desi
+Guru Randhawa - Patola #desi
+Guru Randhawa - Ban Ja Rani #desi
+Guru Randhawa - Made in India #desi
+Guru Randhawa - Ishare Tere #desi
+Guru Randhawa - Slowly Slowly #desi
+Guru Randhawa - Tere Te #desi
+Guru Randhawa - Morni Banke #desi
+Guru Randhawa - Kaun Nachdi #desi
+Guru Randhawa - Naach Meri Rani #desi
+Guru Randhawa - Dance Meri Rani #desi
+Guru Randhawa - Fashion #desi
+
+Harrdy Sandhu - Bijlee Bijlee #desi
+Harrdy Sandhu - Naah #desi
+Harrdy Sandhu - Kya Baat Ay #desi
+Harrdy Sandhu - Backbone #desi
+Harrdy Sandhu - Titliaan #desi
+Harrdy Sandhu - Soch #desi
+Harrdy Sandhu - Joker #desi
+Harrdy Sandhu - Dance Like #desi
+Harrdy Sandhu - Jee Karr Daa #desi
+Harrdy Sandhu - Titliaan Warga #desi
+
+Shankar-Ehsaan-Loy - Kajra Re #desi
+Shankar-Ehsaan-Loy - Senorita #desi
+Shankar-Ehsaan-Loy - Dil Chahta Hai #desi
+Shankar-Ehsaan-Loy - Zinda #desi
+Shankar-Ehsaan-Loy - Maston Ka Jhund #desi
+Shankar-Ehsaan-Loy - Pretty Woman #desi
+Shankar-Ehsaan-Loy - Kal Ho Naa Ho #desi
+Shankar-Ehsaan-Loy - It's The Time To Disco #desi
+Shankar-Ehsaan-Loy - Where's the Party Tonight #desi
+Shankar-Ehsaan-Loy - Mitwa #desi
+
+Udit Narayan - Pehla Nasha #desi
+Udit Narayan - Papa Kehte Hain #desi
+Udit Narayan - Mehndi Laga Ke Rakhna #desi
+Udit Narayan - Bholi Si Surat #desi
+Udit Narayan - Main Yahaan Hoon #desi
+Udit Narayan - Koi Mil Gaya #desi
+Udit Narayan - Kuch Kuch Hota Hai #desi
+Udit Narayan - Ae Mere Humsafar #desi
+Udit Narayan - Jaadu Teri Nazar #desi
+Udit Narayan - Dil To Pagal Hai #desi
+Udit Narayan - Ruk Ja O Dil Deewane | 1995 #desi
+Udit Narayan - Mitwa #desi
+Udit Narayan - Ho Gaya Hai Tujhko To Pyar Sajna | 1995 #desi
+Udit Narayan - Tere Naam #desi
+
+Kumar Sanu - Tujhe Dekha To | 1995 #desi
+Kumar Sanu - Ek Ladki Ko Dekha #desi
+Kumar Sanu - Chura Ke Dil Mera #desi
+Kumar Sanu - Baazigar O Baazigar #desi
+Kumar Sanu - Mera Dil Bhi Kitna Pagal Hai #desi
+Kumar Sanu - Jab Koi Baat Bigad Jaye #desi
+Kumar Sanu - Aankhon Ki Gustakhiyan #desi
+Kumar Sanu - Ladki Badi Anjani Hai #desi
+Kumar Sanu - Tu Mile Dil Khile #desi
+Kumar Sanu - Dil Hai Ke Manta Nahin #desi
+Kumar Sanu - Nazar Ke Samne #desi
+
+# ---- Popular songs that were missing (Apple Music Top Songs + Deezer popularity, Dec 2026) ----
+
+Drake - Janice STFU
+Drake - WAIT FOR U
+Drake - Solar Eclipse
+Drake - Quebec
+Drake - Poetic Justice
+Drake - SOMEBODY LOVES ME
+Drake - Love Me
+Drake - Yebba’s Heartbreak
+Drake - Don’t Matter To Me
+Drake - Rich Baby Daddy
+Drake - NOKIA
+Drake - National Treasures
+Drake - Fair Trade
+Drake - Trust Issues
+Drake - Girls Want Girls
+The Weeknd - Low Life
+The Weeknd - House Of Balloons / Glass Table Girls
+The Weeknd - The Abyss
+Taylor Swift - Christmas Tree Farm
+Taylor Swift - Patient Zero
+Taylor Swift - I Knew It, I Knew You
+Taylor Swift - Opalite
+Taylor Swift - Elizabeth Taylor
+Taylor Swift - Eldest Daughter
+Taylor Swift - Babylon
+Taylor Swift - Pink Clouding
+Taylor Swift - Cleveland!
+Rihanna - Loveeeeeee Song
+Rihanna - Wild Thoughts
+Rihanna - LOYALTY.
+Rihanna - Take Care
+Rihanna - BELIEVE IT
+Rihanna - Love the Way You Lie
+Rihanna - Too Good
+Rihanna - This Is What You Came For
+Rihanna - Rehab
+Bruno Mars - Risk It All
+Bruno Mars - I Just Might
+Bruno Mars - Young, Wild & Free
+Bruno Mars - Dance With Me
+Bruno Mars - On My Soul
+Bruno Mars - Cha Cha Cha
+Bruno Mars - God Was Showing Off
+Bruno Mars - Something Serious
+Bruno Mars - Why You Wanna Fight?
+Lady Gaga - Poker Face
+Lady Gaga - Winter Wonderland
+Lady Gaga - The Cure
+Lady Gaga - Santa Claus Is Coming To Town
+Lady Gaga - The Dead Dance
+Lady Gaga - Oh, When The Saints
+Lady Gaga - RUNWAY
+Lady Gaga - Shape of a Woman
+Lady Gaga - Vanish Into You
+Lady Gaga - Zombieboy
+Lady Gaga - Get Happy
+Travis Scott - Love Galore
+Travis Scott - Type Shit
+Travis Scott - Hats Off
+Travis Scott - Burn This Shit Down
+Travis Scott - Ya Hit
+Travis Scott - Sky Walker
+Travis Scott - Take What You Want
+Travis Scott - Ghostface Killers
+Travis Scott - Trance
+Travis Scott - Fair Trade
+Travis Scott - ZEZE
+Travis Scott - GOD'S COUNTRY
+Travis Scott - RHYNO
+Travis Scott - The London
+Travis Scott - DUMBO
+Calvin Harris - Faking It
+Calvin Harris - Satisfy
+Calvin Harris - Release The Pressure
+Metro Boomin - That's It
+Metro Boomin - All to Myself
+Metro Boomin - Fried
+Metro Boomin - Self Love
+Metro Boomin - Home
+Metro Boomin - Raindrops
+Metro Boomin - On Time
+Metro Boomin - Umbrella
+SZA - Flower In A Hurricane
+SZA - Rich Baby Daddy
+SZA - Slime You Out
+SZA - The Other Side
+SZA - Save The Day
+Future - LIKE ME
+Future - I'M DAT N***A
+Future - Loveeeeeee Song
+Future - Love Me
+Future - Ran To Atlanta
+Future - I just realized.
+Future - Type Shit
+Future - All My Partnas
+Future - LAKEHOUSE.
+Future - Ya Hit
+Future - Petty Too
+Future - Throw Away
+Future - Solo
+Future - We Still Don't Trust You
+Future - Cinderella
+Future - Game Time
+Future - California Girls
+Future - Codeine Crazy
+Future - Radio
+Juice WRLD - Go Hard 2.0
+Juice WRLD - The Light
+Juice WRLD - Godzilla
+Juice WRLD - 1400 / 999 Freestyle
+Juice WRLD - PTSD
+Gunna - how you did that
+Gunna - P power
+Gunna - What Happened To Virgil
+Gunna - wgft
+Gunna - pop it
+Gunna - Heatin Up
+Gunna - COUNT UP
+Gunna - Space Cadet
+Gunna - on one tonight
+Gunna - Spit Propane
+Gunna - made for this shit
+Gunna - just say dat
+Gunna - forever be mine
+Gunna - endless
+Gunna - hakuna matata
+Don Toliver - VOGUE
+Don Toliver - CENTERSTAGE
+Don Toliver - $100,000,000
+Don Toliver - MSG
+Don Toliver - NEW LIFE
+Don Toliver - Crème Brûlée
+Don Toliver - DONCHELLA
+Don Toliver - Are You In Love?
+Don Toliver - 2 MUCH $
+Don Toliver - Headache
+Don Toliver - War Hero
+Don Toliver - Company Pt. 4
+Don Toliver - SURREAL
+Don Toliver - Party With The Boys
+Don Toliver - Let's Get Back
+Don Toliver - Leave This Moment
+Don Toliver - Solar Eclipse
+Don Toliver - E85
+Don Toliver - Cold Shoulder
+Don Toliver - Body
+Don Toliver - Secondhand
+Don Toliver - TF?
+Don Toliver - Lose My Mind
+Don Toliver - Call Back
+Don Toliver - ATM
+Don Toliver - Rendezvous
+Don Toliver - Tiramisu
+Don Toliver - Gemstone
+Lil Baby - LIKE ME
+Lil Baby - Frozen
+Lil Baby - Dead Fresh
+Lil Baby - Right On
+Lil Baby - How It Feels
+Lil Baby - Top Uh It
+Lil Baby - Never Hating
+Lil Baby - Sold Out Dates
+Lil Baby - 3 Headed Goat
+Lil Baby - Mr. Do Something
+Lil Baby - Your Fault
+Lil Baby - All My Partnas
+Lil Baby - Hats Off
+Lil Baby - Ain’t Goin
+Lil Baby - Stuff
+Lil Baby - Dum, Dumb, and Dumber
+Lil Baby - Mrs. Trendsetter
+Ken Carson - gynecologist
+Ken Carson - the acronym
+Ken Carson - fw00
+Ken Carson - deaf note
+Ken Carson - vamp city
+Ken Carson - addiction
+Ken Carson - shadeson
+Ken Carson - ghost
+Ken Carson - possession
+Kanye West - OUT OF MY MIND
+Kanye West - Put On
+Kanye West - Forever
+Kanye West - No Church in the Wild
+Kanye West - Violent Crimes
+Kanye West - God Is
+Kanye West - True Love
+Kanye West - Good Morning
+Kid Cudi - IMY2
+Kid Cudi - Maui Wowie
+Kid Cudi - By Design
+Kid Cudi - love.
+Kid Cudi - Gorgeous
+Kid Cudi - AT THE PARTY
+Kid Cudi - Angel
+Kid Cudi - New Mode
+Kid Cudi - Willing To Trust
+Kid Cudi - Do What I Want
+Kid Cudi - REAL ONES NEVER DIE
+Kid Cudi - WOW
+Kendrick Lamar - 30 For 30
+Kendrick Lamar - goosebumps
+Kendrick Lamar - So Good
+Destroy Lonely - the acronym
+Destroy Lonely - TURNINUP
+Destroy Lonely - Paranoid
+Destroy Lonely - Singapore
+Destroy Lonely - VETERAN
+Destroy Lonely - SYRUP SIPPIN
+Destroy Lonely - screwed up
+Destroy Lonely - money & sex
+Destroy Lonely - catch a kill
+Destroy Lonely - MONSTER
+Destroy Lonely - leash
+Destroy Lonely - jumanji
+Destroy Lonely - whats it gon take?
+Destroy Lonely - CADILLAC
+Destroy Lonely - MEET THE BOSS
+Lil Tecca - Diva
+Lil Tecca - Out of Luck
+Lil Tecca - Left, Right
+Lil Tecca - 120
+Lil Tecca - I CAN’T LET GO
+Lil Tecca - Favorite Lie
+Lil Uzi Vert - Bad and Boujee
+Lil Uzi Vert - What You Saying
+Lil Uzi Vert - Drankin N Smokin
+Lil Uzi Vert - Life Goes On
+Lil Uzi Vert - Wasted
+Lil Uzi Vert - Chill Bae
+Playboi Carti - Type Shit
+Playboi Carti - Timeless
+Playboi Carti - FE!N
+Playboi Carti - AHH YEA
+Playboi Carti - Miss The Rage
+Playboi Carti - RATHER LIE
+Playboi Carti - ILoveUIHateU
+Playboi Carti - FlatBed Freestyle
+Playboi Carti - Let’s Do It
+Playboi Carti - TOXIC
+Playboi Carti - OLYMPIAN
+Yeat - Rendezvous
+Yeat - MISS MY DAWG
+Yeat - Griddlë
+Yeat - Money Twërk
+Yeat - Big tonka
+Yeat - Time Passëd
+Yeat - Rackz got më
+Yeat - Tell më
+Yeat - Made It On Our Own
+Yeat - OH I DID
+Yeat - Lil Krazy
+Yeat - 2TONE
+Yeat - ORCHESTRATË
+Nicki Minaj - Beauty and a Beat
+Nicki Minaj - Side To Side
+Nicki Minaj - All Eyes On You
+Nicki Minaj - Make Me Proud
+Nicki Minaj - Bottoms Up
+Nicki Minaj - Tapout
+Nicki Minaj - Up All Night
+Nicki Minaj - BIG BANK
+Nicki Minaj - My Chick Bad
+Nicki Minaj - Do You Mind
+Nicki Minaj - Rake It Up
+Nicki Minaj - Fly
+Nicki Minaj - Pills N Potions
+Bryson Tiller - Wild Thoughts
+Bryson Tiller - Ciao!
+Bryson Tiller - It Depends
+Bryson Tiller - Blame
+Bryson Tiller - Face Card
+Bryson Tiller - Drop The Lo
+Bryson Tiller - Next To You
+Bryson Tiller - Star Signs
+Bryson Tiller - Keep Doing What You're Doing
+Bryson Tiller - Down Like That
+Bryson Tiller - Self Righteous
+Bryson Tiller - Let Me Explain
+DJ Khaled - BODY IN MOTION
+DJ Khaled - I Wanna Be with You
+DJ Khaled - SUPPOSED TO BE LOVED
+DJ Khaled - Celebrate
+DJ Khaled - BEAUTIFUL
+DJ Khaled - GOD DID
+DJ Khaled - BILLS PAID
+DJ Khaled - I DID IT
+DJ Khaled - One of Them
+LUCKI - Randomly
+LUCKI - Roundtripski
+LUCKI - RIP
+LUCKI - 13
+LUCKI - 60 mgs
+LUCKI - Can't B Trusted
+LUCKI - 3 SMRS STR8
+LUCKI - Slow Down
+LUCKI - Sunset
+LUCKI - Me Myself & I
+LUCKI - TWIN FLOW
+LUCKI - WHERE I BE
+LUCKI - GOODFELLAS
+LUCKI - Cocaine Woman
+LUCKI - 2021 Vibes
+LUCKI - Geeked
+LUCKI - Super Ski
+LUCKI - Poker Face
+LUCKI - New York
+David Guetta - Gone Gone Gone
+David Guetta - When We Were Young
+David Guetta - Beautiful People
+David Guetta - Sad Girls
+David Guetta - You And I, Me And You
+David Guetta - Together
+David Guetta - Forever Young
+David Guetta - On My Love
+Sexyy Red - Come Here
+Sexyy Red - Hurrr Nor Thurrr
+Sexyy Red - Cheetah Print
+Sexyy Red - If You Want It
+Sexyy Red - Motion
+Sexyy Red - Booty Club
+Sexyy Red - Call Your Name
+Sexyy Red - Jiggly Bow Bow
+Sexyy Red - She's Back
+Sexyy Red - Hood 'Yonce
+Sexyy Red - Pound Town 2
+Sexyy Red - It's My Birthday
+Sexyy Red - I Don't Wanna Be Saved
+Sexyy Red - U Kno What To Do
+Cardi B - AH HA
+Cardi B - Tomorrow 2
+Cardi B - Girls Like You
+Cardi B - Never Lose Me
+Cardi B - Don't Chart
+Cardi B - Hello
+Cardi B - Bodega Baddie
+Megan Thee Stallion - Thin Ice
+Megan Thee Stallion - WAP
+Megan Thee Stallion - Tina Tuesday
+Megan Thee Stallion - Ungrateful
+Megan Thee Stallion - Is You Cool
+Megan Thee Stallion - Cognac Queen
+Megan Thee Stallion - Beautiful Mistakes
+Megan Thee Stallion - Bongos
+Megan Thee Stallion - RNB
+Megan Thee Stallion - Cocky Af
+Megan Thee Stallion - B.A.S.
+Megan Thee Stallion - Roc Steady
+Fetty Wap - Promise
+Fetty Wap - 1Hunnid
+Fetty Wap - Boots
+Fetty Wap - $ave Dat Money
+Fetty Wap - Valet
+Fetty Wap - Queen of the Zoo
+Fetty Wap - All In My Head
+Fetty Wap - Nobody's Better
+Fetty Wap - I Remember/Dear Zavier
+Fetty Wap - Sweet Yamz
+Fetty Wap - 1738
+Fetty Wap - White Roses
+Fetty Wap - Real Love
+Fetty Wap - Birthday
+Pitbull - Damn I Love Miami
+Pitbull - Shake
+Pitbull - Fuego
+Pitbull - Now Or Never
+Pitbull - Guantanamera
+Pitbull - El Taxi
+Pitbull - No Lo Trates
+Pitbull - Echa Pa'lla
+Pitbull - Ten Cuidado
+Pitbull - Pa' Los Envidiosos
+Britney Spears - My Only Wish
+Britney Spears - Get Naked
+Pop Smoke - Mr. Jones
+Pop Smoke - The Woo
+Pop Smoke - Zoo York
+Pop Smoke - Tell The Vision
+Pop Smoke - AP
+Pop Smoke - Enjoy Yourself
+Pop Smoke - Gangstas
+Pop Smoke - Merci Beaucoup
+Pop Smoke - Paranoia
+Camila Cabello - The Christmas Song
+Camila Cabello - Sweet Like Candy
+Camila Cabello - Rockin' Around the Christmas Tree
+Camila Cabello - I'll Be Home For Christmas
+Camila Cabello - HOT UPTOWN
+Camila Cabello - Move
+Camila Cabello - HE KNOWS
+Camila Cabello - psychofreak
+OsamaSon - Blonde
+OsamaSon - Werkin
+OsamaSon - All Star
+OsamaSon - Fool
+OsamaSon - Lil O
+OsamaSon - wake up
+OsamaSon - In It
+OsamaSon - uncomfy
+OsamaSon - Whats Happening
+OsamaSon - FMJ
+OsamaSon - Southside
+OsamaSon - She woke Up
+OsamaSon - The Whole World Is Free
+Glokk40Spaz - Paralysis
+Glokk40Spaz - Be Right Back
+Glokk40Spaz - Brutal Honesty
+Glokk40Spaz - Rob B4 I Rap
+Glokk40Spaz - Violet
+Glokk40Spaz - Remember Me
+Glokk40Spaz - Die With Regret
+Glokk40Spaz - 2 Fa 2
+Glokk40Spaz - One Bad Dream
+Glokk40Spaz - Be A Man
+Glokk40Spaz - Headless Horseman
+Glokk40Spaz - NEW EDiTiON
+Glokk40Spaz - Vixen
+NAV - Baguettes in the Face
+NAV - Calling
+NAV - Friends & Family
+NAV - Off White VLONE
+NAV - WOAH
+NAV - Car Sick
+NAV - One Time
+NAV - A$AP Ferg
+NAV - Trimski
+NAV - REAL ME
+NAV - MUTT
+NAV - YOU
+NAV - UNLIMITED
+NAV - Recap
+NAV - Run It Up
+NAV - Never Change
+Nettspend - Tommy
+Nettspend - Skipping Class
+Nettspend - We Not Like You
+Nettspend - F*CK SWAG
+Nettspend - wake up
+Nettspend - Impact
+Nettspend - JSX
+Nettspend - Shine N Peace
+Nettspend - LL50
+Nettspend - What They Say
+Nettspend - Drankdrankdrank
+Nettspend - Beach leak
+Nettspend - sober
+Nettspend - pain talk
+Nettspend - crack
+Nettspend - meet me in richmond
+Che - Love
+Che - Miley Cyrus
+Che - Og Ginobili
+Che - sol
+Che - Sayso
+Che - agenda
+Che - 2sday
+Che - The Final Agenda
+Che - EARDRUMMER
+Che - Pizza Time
+Che - Pose For The Pic
+Che - Million Dollar Mansion
+Che - MAKE OUT WITH MY CHOPPA
+Che - Children Shouldn't Play With Dead Things
+Che - UAV
+Che - Tell U Sum
+Che - DIE HARD
+Che - HOLY MOLY
+Che - MONSTER
+Che - Like Lil Mexico
+Lazer Dim 700 - Laced max
+Lazer Dim 700 - WTM
+Lazer Dim 700 - Asian Rock
+Lazer Dim 700 - Camp Rock
+Lazer Dim 700 - Treacherous
+Lazer Dim 700 - Hangover
+Lazer Dim 700 - beachside
+Lazer Dim 700 - Load Out
+Lazer Dim 700 - Greg Heffley
+Lazer Dim 700 - wigan out
+Lazer Dim 700 - Tony Dim
+Lazer Dim 700 - Feel like 2016
+Lazer Dim 700 - evil curse
+Lazer Dim 700 - Floyd
+Lazer Dim 700 - eternal bleeding
+Lazer Dim 700 - 31015
+Lazer Dim 700 - SPOOKY
+Lazer Dim 700 - Diary
+Lazer Dim 700 - Lifestyle
+Lazer Dim 700 - Tempestry
+Lazer Dim 700 - Day 1
+Lazer Dim 700 - GREENED OUT
+2hollis - The Lady In Red
+2hollis - Warhorse
+2hollis - i2i
+2hollis - Skin
+2hollis - Pressure
+2hollis - Human After All
+2hollis - cliche
+2hollis - Hurt
+2hollis - Sophie
+2hollis - Heaven Speaker
+2hollis - Sex
+2hollis - My One And Only
+2hollis - Eyes Wide Closed
+2hollis - Today
+Homixide Gang - Delinquent
+Homixide Gang - Five Dents
+Homixide Gang - 5 Hunnit Bags
+Homixide Gang - 40 FLOORS UP
+Homixide Gang - INFAMOUS
+Summrs - just cant
+Summrs - Back 2 Da Basics
+Summrs - Swing Ya Pole
+Summrs - CRY IN THE MIRROR
+Summrs - Catch a Kill
+Summrs - out da window
+Summrs - Martin & Gina
+Summrs - So Much Cheese
+Summrs - Rino Hercules
+Summrs - FDN
+Summrs - Wakeup
+Summrs - Z06
+Summrs - FRENCH TIPS
+Summrs - Bloods Always Thicker
+Summrs - SUICIDE DOORS
+Summrs - bird allegiance
+Summrs - From da Heart
+Summrs - Where we left off
+Summrs - MOLLYPARTY
+Summrs - BADMAN
+Summrs - What we have
+Cochise - TURN IT UP
+Cochise - DO IT AGAIN
+Cochise - Knicks
+Cochise - GRIND
+Cochise - SO MUCH FUN
+Cochise - CAUTIOUS
+Cochise - WHO DAT
+Cochise - Red Head
+Cochise - ON MY MIND
+Cochise - HASHTAG
+Cochise - PLASMA
+Cochise - KANEKI
+Cochise - Hollow
+Cochise - HOP IN THE WHIP
+Cochise - Yessir
+Cochise - IT'S A TRAP
+Cochise - JACKPOT
+Cochise - SRT
+Cochise - LONG WAY
+Cochise - EWING
+Cochise - CUSTARD
+SoFaygo - Everyday
+SoFaygo - MM3
+SoFaygo - Off the Map
+SoFaygo - Die For Me
+SoFaygo - Smoke
+SoFaygo - MP5
+SoFaygo - Stay Awake
+SoFaygo - Hang With the Goats
+SoFaygo - Chrome
+SoFaygo - MONSTER
+SoFaygo - CRASH OUT
+SoFaygo - Don't Hold The Fire
+SoFaygo - OPEN IT UP
+SoFaygo - Slip
+SoFaygo - BACK IN THE MIX
+SoFaygo - SAFE
+SoFaygo - EXTREME
+SoFaygo - Out
+Avicii - For a Better Day
+Avicii - Let's Ride Away
+Avicii - The Days
+Avicii - What Would I Change It To
+Avicii - Tough Love
+Avicii - Friend of Mine
+Avicii - Feeling Good
+Avicii - Superlove
+Avicii - Heart Upon My Sleeve
+Avicii - My Feelings For You
+Avicii - Taste The Feeling
+Swedish House Mafia - Happiness Is So Sad
+Swedish House Mafia - Turn On The Lights again..
+Swedish House Mafia - Finally
+Swedish House Mafia - See The Light
+Swedish House Mafia - Wait So Long
+Swedish House Mafia - Ray Of Solar
+Swedish House Mafia - Don't Go Mad
+Swedish House Mafia - Calling On
+Swedish House Mafia - Time
+Swedish House Mafia - For You
+Zedd - Make You Say
+Zedd - Inside Out
+Zedd - Follow
+Zedd - You've Got To Let Go If You Want To Be Free
+Zedd - 1685
+Zedd - Funny
+Zedd - Ignite
+Zedd - True Colors
+Zedd - Transmission
+Zedd - Addicted To A Memory
+Zedd - Out of Time
+Skrillex - Working For It
+Skrillex - Don't Go
+Skrillex - Ego Death
+Skrillex - Narcissistic Cannibal
+Skrillex - Baby again..
+Skrillex - Supersonic
+Skrillex - Fine Day Anthem
+Skrillex - Ragga Bomb
+Skrillex - Would You Ever
+Skrillex - Soma
+Skrillex - Breakn' a Sweat
+Skrillex - Kora
+Skrillex - Thistle
+Skrillex - XENA
+Martin Garrix - Not Giving Up On Us
+Martin Garrix - Bizarre
+Martin Garrix - Repeat It
+Martin Garrix - Catharina
+Martin Garrix - Drown
+Martin Garrix - Real Love
+Martin Garrix - Loop
+Martin Garrix - MAD
+Martin Garrix - Hero
+Martin Garrix - This Dream of You
+Martin Garrix - Higher Ground
+Martin Garrix - Fireflies
+Martin Garrix - We Are The People
+Martin Garrix - Told You So
+Martin Garrix - Smile
+Martin Garrix - Forever
+Martin Garrix - Pressure
+Kygo - Dancing Feet
+Kygo - Before You Know It
+Kygo - Whatever
+Kygo - Save My Love
+Kygo - Take Me Back
+Kygo - I'll Wait
+Kygo - Without You
+Kygo - That's When You Know
+Kygo - Lost Without You
+Kygo - Woke Up in Love
+Kygo - For Life
+Kygo - Hot Stuff
+Kygo - Heaven On Your Mind
+Kygo - Stars Will Align
+Kygo - Say Say Say
+Kygo - Hold On Me
+Kygo - Chasing Paradise
+The Chainsmokers - ALL THE TIME
+The Chainsmokers - Hope
+The Chainsmokers - Addicted
+The Chainsmokers - I Love U
+The Chainsmokers - Echo
+The Chainsmokers - Take What You Need
+The Chainsmokers - Jungle
+The Chainsmokers - Baby
+The Chainsmokers - High
+The Chainsmokers - Love Is Kind
+The Chainsmokers - It Won't Kill Ya
+The Chainsmokers - White Wine & Adderall
+The Chainsmokers - The Cure
+The Chainsmokers - Family
+Marshmello - Come & Go
+Marshmello - Another Drink
+Marshmello - Hate the Other Side
+Marshmello - Where We Go
+Marshmello - El Merengue
+Marshmello - Fell In Love
+Marshmello - Numb
+Marshmello - We Don’t Get Along
+Marshmello - Phoenix
+Marshmello - American Psycho
+Marshmello - Hollow
+Marshmello - Dreaming
+Marshmello - Slow Motion
+Marshmello - Sou Musa do Verão
+Marshmello - Esta Vida
+Marshmello - Close My Eyes
+Marshmello - Holy Water
+Marshmello - Save My Love
+Major Lazer - ALREADY
+Major Lazer - Closer to You
+Major Lazer - Hell and High Water
+Major Lazer - RoTATe wiTh aMeRiCa FOsTeR, sKiLLiBeNg aNd bEAM
+Major Lazer - Can't Take It From Me
+Major Lazer - Lay Your Head On Me
+Major Lazer - Rave de Favela
+Major Lazer - All My Love
+Major Lazer - Trigger
+Major Lazer - I Don't Care About Nothing
+Major Lazer - Titans
+Major Lazer - No Place Like Home
+Major Lazer - Believer
+DJ Snake - Lean On
+DJ Snake - WORSHIP
+DJ Snake - U Are My High
+DJ Snake - You Are My High
+DJ Snake - Please Don't Change
+DJ Snake - Something Wrong
+DJ Snake - TEKA
+DJ Snake - Westside Story
+DJ Snake - In The Dark
+DJ Snake - Paradise
+DJ Snake - Diana
+DJ Snake - Noventa
+DJ Snake - Tsunami
+Tiësto - CONTIGO
+Tiësto - OMG!
+Tiësto - RVN
+Tiësto - Need to Feel Loved
+Tiësto - Tantalizing
+Tiësto - Bring Me To Life
+Tiësto - Nyana
+Tiësto - Lose You
+Tiësto - Drifting
+Tiësto - Thank You
+Tiësto - I Follow Rivers
+Tiësto - Mockingbird
+Tiësto - Pump It Louder
+Tiësto - Hard To be Around
+Tiësto - Beautiful Places
+Tiësto - Una Velita
+Tiësto - BOOM
+Tiësto - Won’t Be Possible
+Tiësto - Rule The World
+deadmau5 - Escape
+deadmau5 - Monophobia
+deadmau5 - Alive
+deadmau5 - When The Summer Dies
+deadmau5 - Bright Lights
+deadmau5 - Take Me High
+deadmau5 - Science
+deadmau5 - My Heart Has Teeth
+deadmau5 - Fabienk
+deadmau5 - Hyperlandia
+deadmau5 - Polaris
+deadmau5 - Quezacotl
+deadmau5 - XYZ
+deadmau5 - Ameonna
+deadmau5 - Pomegranate
+deadmau5 - cabin
+deadmau5 - Sacrifice
+deadmau5 - Sixes
+deadmau5 - Re_Jaded
+deadmau5 - 4ware
+A.R. Rahman - Mangal Rang #desi
+A.R. Rahman - Vellipomaakey #desi
+A.R. Rahman - Deewaana Deewaana #desi
+A.R. Rahman - Aachi Aachi #desi
+A.R. Rahman - Jai Jai Ram #desi
+A.R. Rahman - Chikiri Chikiri #desi
+A.R. Rahman - Maahi Ve #desi
+A.R. Rahman - New York Nagarama #desi
+A.R. Rahman - Shree Hanuman Chalisa #desi
+A.R. Rahman - Nuvvunte Naa Jathagaa #desi
+A.R. Rahman - Innum Konjam Naeram #desi
+A.R. Rahman - Kundanapu Bomma #desi
+A.R. Rahman - Raanjhanaa #desi
+A.R. Rahman - Ponmagal Vandaal #desi
+A.R. Rahman - Ravana Tandavam #desi
+A.R. Rahman - Kannukkul Kannai #desi
+A.R. Rahman - Judi Jodi #desi
+Arijit Singh - Gehra Hua #desi
+Arijit Singh - Tu Mil Jaaye #desi
+Arijit Singh - Tainu Khabar Nahi #desi
+Arijit Singh - Ghungroo #desi
+Arijit Singh - Aabaad Barbaad #desi
+Arijit Singh - Darkhaast #desi
+Arijit Singh - Chahun Main Ya Naa #desi
+Arijit Singh - Mangal Rang #desi
+Arijit Singh - Agar Tum Saath Ho #desi
+Arijit Singh - Intezaar #desi
+Arijit Singh - Khwaab Dekhoon #desi
+Arijit Singh - Sitaare #desi
+Arijit Singh - Sawan Aaya Hai #desi
+Arijit Singh - Ishq Mubarak #desi
+Devi Sri Prasad - Ammadu Let's Do Kummudu #desi
+Devi Sri Prasad - Karige Loga #desi
+Devi Sri Prasad - Follow Follow #desi
+Devi Sri Prasad - Uppenantha #desi
+Devi Sri Prasad - Vaadi Vaadi #desi
+Devi Sri Prasad - Boss Party #desi
+Devi Sri Prasad - Super Machi #desi
+Devi Sri Prasad - Kadhal Vandhale #desi
+Devi Sri Prasad - Mr. Perfect #desi
+Devi Sri Prasad - Bujji Thalli #desi
+Devi Sri Prasad - Charuseela #desi
+Devi Sri Prasad - Viral Vayyari #desi
+Devi Sri Prasad - Paakatha #desi
+Devi Sri Prasad - Dheemthanakka Thillana #desi
+Devi Sri Prasad - Pudikale Pudikudhu #desi
+Devi Sri Prasad - Yaaro En Nenjai #desi
+Devi Sri Prasad - Sottavaala #desi
+Devi Sri Prasad - Vaada Maappilley #desi
+Pritam - Hawayein #desi
+Pritam - Aabaad Barbaad #desi
+Pritam - Dooriyan #desi
+Pritam - Channa Mereya #desi
+Pritam - Pehli Nazar Mein #desi
+Pritam - Kesariya #desi
+Pritam - Bulleya #desi
+Pritam - Zara Sa #desi
+Pritam - Shayad #desi
+Pritam - Ae Dil Hai Mushkil #desi
+Pritam - Tera Hone Laga Hoon #desi
+Pritam - Tune Jo Na Kaha #desi
+Pritam - Bandhu 2.0 #desi
+Pritam - Tum Mile #desi
+Pritam - Mashooqa #desi
+Pritam - Janam Janam #desi
+Pritam - Teri Ore #desi
+Pritam - Saree Ke Fall Sa #desi
+Pritam - Gerua #desi
+Shreya Ghoshal - Tere Liye #desi
+Shreya Ghoshal - Mangal Rang #desi
+Shreya Ghoshal - Vaaroon Forever #desi
+Shreya Ghoshal - Thodi Si Daaru #desi
+Shreya Ghoshal - Samjhawan #desi
+Shreya Ghoshal - Ji Ji Re Ji #desi
+Shreya Ghoshal - Jeene Laga Hoon #desi
+Shreya Ghoshal - Piya O Re Piya #desi
+Shreya Ghoshal - Jai Jai Ram #desi
+Shreya Ghoshal - O Rangrez #desi
+Shreya Ghoshal - Saibo #desi
+Shreya Ghoshal - Munbe Vaa #desi
+Shreya Ghoshal - Soniyo #desi
+Shreya Ghoshal - Chaar Kadam #desi
+Shreya Ghoshal - Dil Ye Bekarar Kyun Hai #desi
+Shreya Ghoshal - Thodi Der #desi
+Shreya Ghoshal - Bahara #desi
+Shreya Ghoshal - Ye Ishq Hai #desi
+Shreya Ghoshal - Dhola Ji #desi
+Shreya Ghoshal - Sunn Raha Hai #desi
+Shreya Ghoshal - Jab Mehndi Lag Lag Jaave #desi
+Atif Aslam - Tere Liye #desi
+Atif Aslam - O Saathi #desi
+Atif Aslam - Tu Chahiye #desi
+Atif Aslam - Tere Bin #desi
+Atif Aslam - Bakhuda Tumhi Ho #desi
+Atif Aslam - O Mere Khuda #desi
+Atif Aslam - O'meri Laila #desi
+Atif Aslam - Tera Naam Doon #desi
+Atif Aslam - Dekhte Dekhte #desi
+Atif Aslam - Mast Qalandar #desi
+Anirudh Ravichander - One Name #desi
+Anirudh Ravichander - One Sun One Moon #desi
+Anirudh Ravichander - Monica #desi
+Anirudh Ravichander - Bindaas #desi
+Anirudh Ravichander - Ala Bolelo #desi
+Anirudh Ravichander - Putaapu Gang #desi
+Anirudh Ravichander - Raga of Revenge #desi
+Anirudh Ravichander - Aaya Sher #desi
+Anirudh Ravichander - Shaitaan #desi
+Anirudh Ravichander - Gaali Vaaluga #desi
+Anirudh Ravichander - Veramaari #desi
+Anirudh Ravichander - Gangu Leader #desi
+Anirudh Ravichander - Hangova #desi
+Anirudh Ravichander - Netru Ponavai #desi
+Anirudh Ravichander - Powerhouse #desi
+Anirudh Ravichander - Malayla #desi
+Anirudh Ravichander - Kannazhaga #desi
+Sonu Nigam - Saathiya #desi
+Sonu Nigam - Guzarish #desi
+Sonu Nigam - Soniyo #desi
+Sonu Nigam - Move #desi
+Sonu Nigam - Allah Maaf Kare #desi
+Sonu Nigam - Maahi Ve #desi
+Sonu Nigam - Tumhi Dekho Naa #desi
+Sonu Nigam - Papa Meri Jaan #desi
+Sonu Nigam - Pardesiya #desi
+Sonu Nigam - Salaam-E-Ishq #desi
+Sonu Nigam - Shukran Allah #desi
+Sonu Nigam - Tainu Leke #desi
+Sonu Nigam - Maria Maria #desi
+Sonu Nigam - Tu Fiza Hai #desi
+Sonu Nigam - Manasellam Mazhaiye #desi
+Sonu Nigam - Ishq Hua #desi
+Sonu Nigam - Dil Dooba #desi
+Badshah - Naina #desi
+Badshah - Ban Ja Tu #desi
+Badshah - Buzz #desi
+Badshah - Mahiya #desi
+Badshah - Banger #desi
+Badshah - Players #desi
+Badshah - God Damn #desi
+Badshah - Bolo Har Har Har #desi
+Badshah - Akh Lad Jaave #desi
+Badshah - Voodoo #desi
+Badshah - Sajna, Say Yes To The Dress #desi
+Badshah - Paani Paani #desi
+Diljit Dosanjh - POKITO #desi
+Diljit Dosanjh - Ranjha #desi
+Diljit Dosanjh - Champagne #desi
+Diljit Dosanjh - Dealer #desi
+Diljit Dosanjh - Devil #desi
+Diljit Dosanjh - Ez-Ez #desi
+Diljit Dosanjh - Naina #desi
+Diljit Dosanjh - Teri Ni Kararan #desi
+Diljit Dosanjh - Hoops #desi
+Diljit Dosanjh - Proper Patola #desi
+Diljit Dosanjh - Lalkara #desi
+Diljit Dosanjh - Ishq Di Baajiyaan #desi
+Diljit Dosanjh - Kufar #desi
+Diljit Dosanjh - Morni #desi
+Diljit Dosanjh - Waliyan #desi
+Diljit Dosanjh - Love Like This #desi
+AP Dhillon - Wo Noor #desi
+AP Dhillon - Spaceship #desi
+AP Dhillon - Thodi Si Daaru #desi
+AP Dhillon - Without Me #desi
+AP Dhillon - Thinking of You #desi
+AP Dhillon - Bora Bora #desi
+AP Dhillon - By My Side #desi
+AP Dhillon - STFU #desi
+AP Dhillon - Tere Te #desi
+AP Dhillon - Raatan Lambiyan #desi
+AP Dhillon - Losing Myself #desi
+AP Dhillon - Problems Over Peace #desi
+Sidhu Moose Wala - Never Fold #desi
+Sidhu Moose Wala - Outlaw #desi
+Sidhu Moose Wala - Jatt Da Muqabala #desi
+Sidhu Moose Wala - Kaali Hoodie #desi
+Sidhu Moose Wala - East Side Flow #desi
+Sidhu Moose Wala - These Days #desi
+Sidhu Moose Wala - Phantom Ferrari #desi
+Sidhu Moose Wala - 0008 #desi
+Sidhu Moose Wala - Selfmade #desi
+Sidhu Moose Wala - Barota #desi
+Sidhu Moose Wala - GAME #desi
+Sidhu Moose Wala - Ghostface Killah #desi
+Sidhu Moose Wala - Eyes on Me #desi
+Sidhu Moose Wala - Devil #desi
+Sidhu Moose Wala - Mera Na #desi
+Sidhu Moose Wala - Sohne Lagde #desi
+Karan Aujla - Ashke #desi
+Karan Aujla - Antidote #desi
+Karan Aujla - Straight Up #desi
+Karan Aujla - At Peace #desi
+Karan Aujla - For A Reason #desi
+Karan Aujla - I Really Do... #desi
+Karan Aujla - Low Fade #desi
+Karan Aujla - MF Gabhru! #desi
+Karan Aujla - Wavy #desi
+Karan Aujla - Rap Killa #desi
+Karan Aujla - 5-7 #desi
+Karan Aujla - Boyfriend #desi
+Karan Aujla - Real Bad Man #desi
+Karan Aujla - Aujla Szn #desi
+Karan Aujla - HIM. #desi
+Karan Aujla - Daytona #desi
+Karan Aujla - Tell Me #desi
+Yo Yo Honey Singh - Manali Trance #desi
+Yo Yo Honey Singh - Casa Tupka Anthemo #desi
+Yo Yo Honey Singh - Party On My Mind #desi
+Yo Yo Honey Singh - Yaar Naa Miley #desi
+Yo Yo Honey Singh - One Thousand Miles #desi
+Yo Yo Honey Singh - Dil Chori #desi
+Yo Yo Honey Singh - Millionaire #desi
+Yo Yo Honey Singh - Ethir Neechal #desi
+Yo Yo Honey Singh - Gal Ban Gayi #desi
+Yo Yo Honey Singh - Aadat #desi
+Yo Yo Honey Singh - Saiyaan Ji #desi
+Vishal-Shekhar - Hum Dono #desi
+Vishal-Shekhar - Tu Meri Main Tera Main Tera Tu Meri #desi
+Vishal-Shekhar - Dil Musafir #desi
+Vishal-Shekhar - Tenu Zyada Mohabbat #desi
+Vishal-Shekhar - Mudh Ja Raahiye #desi
+Vishal-Shekhar - Lage Raho #desi
+Vishal-Shekhar - Jaanejana #desi
+Vishal-Shekhar - Tumse Achcha Kaun Hai #desi
+Vishal-Shekhar - Hasina Maan Le #desi
+Vishal-Shekhar - Dil Ki Nazar #desi
+Vishal-Shekhar - Dil Bhi Pighal Raha Hai #desi
+Vishal-Shekhar - Broken World #desi
+Vishal-Shekhar - O Saki Saki #desi
+Vishal-Shekhar - Ajab Si #desi
+Vishal-Shekhar - Jhoome Jo Pathaan #desi
+Vishal-Shekhar - Main Agar Kahoon #desi
+Vishal-Shekhar - Titli #desi
+Vishal-Shekhar - Deewangi Deewangi #desi
+Vishal-Shekhar - Jag Soona Soona Lage #desi
+Sid Sriram - Vellipomaake #desi
+Sid Sriram - Ninnu Chuse Anandamlo #desi
+Sid Sriram - Minnalvala #desi
+Sid Sriram - Vachindamma #desi
+Sid Sriram - Nuvvunte Naa Jathagaa #desi
+Sid Sriram - Asalayavale #desi
+Sid Sriram - Vazhithunaiye #desi
+Sid Sriram - Mozhiye #desi
+Sid Sriram - Adiga Adiga #desi
+Sid Sriram - Mallika Gandha #desi
+Sid Sriram - The One #desi
+Sid Sriram - Nee Singam Dhan #desi
+Sid Sriram - Arerey Manasa #desi
+Sid Sriram - Kalla Nikkiriye #desi
+Sid Sriram - Kadhaippoma #desi
+Sid Sriram - Mudhal Nee Mudivum Nee Title Track #desi
+Sid Sriram - Nijame Ne Chebutunna #desi
+Sid Sriram - Out Of Time #desi
+Sid Sriram - High on Love #desi
+Sid Sriram - Do The Dance #desi
+Sid Sriram - Yennai Maatrum Kadhale #desi
+Sid Sriram - The Hard Way #desi
+Sid Sriram - Thaarame Thaarame #desi
+KK - Tu Aashiqui Hai #desi
+KK - Dus Bahane #desi
+KK - Tujhe Sochta Hoon #desi
+KK - Kya Mujhe Pyaar Hai #desi
+KK - Piya Aaye Na #desi
+KK - Party On My Mind #desi
+KK - Ajab Si #desi
+KK - Haan Tu Hain #desi
+KK - Make Some Noise For the Desi Boyz #desi
+KK - Jannatein Kahan #desi
+KK - It's the Time to Disco #desi
+KK - Such Keh Raha Hai #desi
+KK - O Meri Jaan #desi
+KK - O Humdum Suniyo Re #desi
+KK - missedcalls #desi
+KK - Chale Jaise Hawaien #desi
+KK - Bas Ek Pal #desi
+KK - Vaartha Onnu #desi
+KK - Dil Kyun Yeh Mera #desi
+KK - Khâimâ #desi
+M.M. Keeravani - A Vachi B Pai #desi
+M.M. Keeravani - Rana Kumbha #desi
+M.M. Keeravani - Dheera Dheera #desi
+M.M. Keeravani - Globetrotter #desi
+M.M. Keeravani - Gundu Sudhi #desi
+M.M. Keeravani - Thelusa Manasa #desi
+M.M. Keeravani - Duvvina Talane | 2021 #desi
+M.M. Keeravani - Agni Skalana #desi
+M.M. Keeravani - Konchem Konchem #desi
+M.M. Keeravani - Ne Ne Nani Ne #desi
+M.M. Keeravani - Jaamurathiri #desi
+M.M. Keeravani - Govindaa Sritha #desi
+M.M. Keeravani - Vaastu Bagunde #desi
+M.M. Keeravani - Wkkb #desi
+M.M. Keeravani - Nallka Nallani #desi
+M.M. Keeravani - Nunugu Misalodu #desi
+M.M. Keeravani - The Arrival #desi
+M.M. Keeravani - Raa Raa #desi
+M.M. Keeravani - Janani #desi
+M.M. Keeravani - Punnara Kanavine #desi
+M.M. Keeravani - Sangamante #desi
+M.M. Keeravani - Kunnamkulam Kozhikkode #desi
+M.M. Keeravani - Eecha Eecha #desi
+Thaman S - To Orochi With Love #desi
+Thaman S - OG Universe #desi
+Thaman S - Jai Kottu #desi
+Thaman S - Pardah Hai #desi
+Thaman S - Kabhi Kabhi Mere Dil Mein #desi
+Thaman S - Main Pal Do Pal #desi
+Thaman S - Tum Tum #desi
+Thaman S - Kalasala Kalasala #desi
+Thaman S - Yaarukkum Sollaama #desi
+Thaman S - Mangalyam #desi
+Thaman S - Trance of Omi #desi
+Thaman S - Neduvaali #desi
+Thaman S - Mazhaiye Mazhaiye #desi
+Sachet Tandon - Ishq Mein #desi
+Sachet Tandon - Humraah #desi
+Sachet Tandon - Humsafar #desi
+Sachet Tandon - Sachiya Mohabbatan #desi
+Sachet Tandon - Mehram #desi
+Sachet Tandon - Barbaadiyan #desi
+Sachet Tandon - Jug Jug Jeeve #desi
+Sachet Tandon - Jind Meriye #desi
+Sachet Tandon - Psycho Saiyaan #desi
+Sachet Tandon - Tu Hai Meri #desi
+Sachet Tandon - Mere Mehboob #desi
+Sachet Tandon - Ishq Da Chehra #desi
+Sachet Tandon - Baliye Re #desi
+Sachet Tandon - Tera Yaar Hoon Main Title Track #desi
+Sachet Tandon - Maiyya #desi
+Sachet Tandon - Simroon Tera Naam #desi
+Vishal Mishra - Tum Ho Toh #desi
+Vishal Mishra - Pehla Pyaar #desi
+Vishal Mishra - Jaanam #desi
+Vishal Mishra - Khoobsurat #desi
+Vishal Mishra - Raga of Madness #desi
+Vishal Mishra - Nai Lagda #desi
+Vishal Mishra - Pyar Ho #desi
+Vishal Mishra - Tum Jeene Ki Wajah Ho #desi
+Vishal Mishra - Kaattuchembakam #desi
+Vishal Mishra - Massa Massa #desi
+Vishal Mishra - Sahana Sahana #desi
+Vishal Mishra - Jaate Hue Lamhon #desi
+Vishal Mishra - Aaj Bhi 2 #desi
+Vishal Mishra - Evarevaro #desi
+Vishal Mishra - Etthara Jenda #desi
+Vishal Mishra - Rathamaarey #desi
+Vishal Mishra - Deewaniyat #desi
+B Praak - Car Nachdi #desi
+B Praak - Heer Aasmani #desi
+B Praak - Radha Gori Gori #desi
+B Praak - Kuch Bhi Ho Jaye #desi
+B Praak - O Saki Saki #desi
+B Praak - Soch #desi
+B Praak - Yaarr Ni Milyaa #desi
+B Praak - Dholna #desi
+B Praak - Urave Nyayama #desi
+B Praak - Braj Ras #desi
+B Praak - Kaun Hoye Ga #desi
+B Praak - Hornn Blow #desi
+B Praak - Mahakaal #desi
+B Praak - Allah De Bandeya #desi
+B Praak - Paagla #desi
+B Praak - Parindey #desi
+B Praak - Tujhe Yaad Na Meri Ayee #desi
+B Praak - Naah Goriye #desi
+Jubin Nautiyal - Barbaad #desi
+Jubin Nautiyal - Agar Ho Tum #desi
+Jubin Nautiyal - Gazab Ka Hai Din #desi
+Jubin Nautiyal - Aakhri Ishq #desi
+Jubin Nautiyal - Ik Tu Hai ❤️ #desi
+Jubin Nautiyal - Shri Krishna Govind Hare Murari #desi
+Jubin Nautiyal - Samjho Na #desi
+Jubin Nautiyal - Meri Zindagi Hai Tu #desi
+Jubin Nautiyal - The Humma Song #desi
+Jubin Nautiyal - Tu Tu Hai Wahi #desi
+Jubin Nautiyal - Mere Ghar Ram Aaye Hain #desi
+Jubin Nautiyal - Vaarevaa Vaarevaa #desi
+Jubin Nautiyal - Chaudhary #desi
+Jubin Nautiyal - Suna Hai #desi
+Neha Kakkar - Gal Ban Gayi #desi
+Neha Kakkar - Chhote Chhote Peg #desi
+Neha Kakkar - Aa To Sahi #desi
+Neha Kakkar - The Hook up Song #desi
+Neha Kakkar - Oonchi Hai Building 2.0 #desi
+Neha Kakkar - Badri Ki Dulhania #desi
+Neha Kakkar - Yaad Piya Ki Aane Lagi #desi
+Neha Kakkar - Main Tera Boyfriend #desi
+Neha Kakkar - Morni Banke #desi
+Neha Kakkar - Aao Raja #desi
+Neha Kakkar - Tu Hi Yaar Mera #desi
+Neha Kakkar - Suroor #desi
+Neha Kakkar - Ek Toh Kum Zindagani #desi
+Neha Kakkar - Diamond Da Challa #desi
+Neha Kakkar - Sorry Song #desi
+Guru Randhawa - Moon Rise #desi
+Guru Randhawa - Sirra #desi
+Guru Randhawa - Qatal #desi
+Guru Randhawa - Mehendi Wale Haath #desi
+Guru Randhawa - Punjabiyan Di Dhee #desi
+Guru Randhawa - AZUL #desi
+Guru Randhawa - Tera Saath Ho #desi
+Guru Randhawa - Suit #desi
+Guru Randhawa - PERFECT #desi
+Guru Randhawa - SHKINI #desi
+Guru Randhawa - DOPAMINE #desi
+Guru Randhawa - Qeher #desi
+Guru Randhawa - Fosho #desi
+Harrdy Sandhu - Tuu #desi
+Harrdy Sandhu - Yaarr Ni Milyaa #desi
+Harrdy Sandhu - WOW #desi
+Harrdy Sandhu - Chandigarh Mein #desi
+Harrdy Sandhu - Hornn Blow #desi
+Harrdy Sandhu - VALLAH #desi
+Harrdy Sandhu - Naa Ji Naa #desi
+Harrdy Sandhu - Naah Goriye #desi
+Harrdy Sandhu - Tevar #desi
+Harrdy Sandhu - Kudiyan Lahore Diyan #desi
+Harrdy Sandhu - Stuck On You #desi
+Harrdy Sandhu - Tu Ru Ruu #desi
+Shankar-Ehsaan-Loy - Ishq Di Baajiyaan #desi
+Shankar-Ehsaan-Loy - O Rangrez #desi
+Shankar-Ehsaan-Loy - Mera Yaar #desi
+Shankar-Ehsaan-Loy - Tere Naina #desi
+Shankar-Ehsaan-Loy - Maahi Ve #desi
+Shankar-Ehsaan-Loy - Tumhi Dekho Naa #desi
+Shankar-Ehsaan-Loy - Chedkhaniyaan #desi
+Shankar-Ehsaan-Loy - Sajdaa #desi
+Shankar-Ehsaan-Loy - Agar Main Kahoon #desi
+Shankar-Ehsaan-Loy - Aaj Kal Zindagi #desi
+Shankar-Ehsaan-Loy - Chup Chup Ke #desi
+Shankar-Ehsaan-Loy - Slow Motion Angreza #desi
+Shankar-Ehsaan-Loy - Bol Na Halke Halke #desi
+Shankar-Ehsaan-Loy - Nach Baliye #desi
+Shankar-Ehsaan-Loy - Jhoom Barabar Jhoom #desi
+Shankar-Ehsaan-Loy - Dhadak Dhadak #desi
+Shankar-Ehsaan-Loy - Hadd Kar De #desi
+Udit Narayan - Hum Pyaar Karne Wale #desi
+Udit Narayan - Maahi Ve #desi
+Udit Narayan - Taal Se Taal #desi
+Udit Narayan - Tere Bagair #desi
+Udit Narayan - Achchi Lagti Ho #desi
+Udit Narayan - Ek Dilruba Hai #desi
+Udit Narayan - Neend Churayee Meri #desi
+Udit Narayan - Jo Bhi Kasmein #desi
+Udit Narayan - Agar Main Kahoon #desi
+Udit Narayan - Yun Hi Chala Chal #desi
+Udit Narayan - Aao Naa #desi
+Udit Narayan - Bole Chudiyan #desi
+Udit Narayan - Dhire Dhire Aap Mere #desi
+Udit Narayan - Yaara Yaara #desi
+Udit Narayan - Dholida #desi
+Udit Narayan - Chaaha Hai Tujhko #desi
+Udit Narayan - Falak Tak #desi
+Kumar Sanu - Aankhon Se Tune Kya Keh Diya #desi
+Kumar Sanu - Raah Mein Unse Mulaqat #desi
+Kumar Sanu - Ae Kash Ke Hum #desi
+Kumar Sanu - Meri Mehbooba #desi
+Kumar Sanu - Neend Churayee Meri #desi
+Kumar Sanu - Aankh Marey #desi
+Kumar Sanu - Ek Din Aap #desi
+Kumar Sanu - Main Duniya Bhula Doonga #desi
+Kumar Sanu - Tu Pyar Hai Kisi Aur Ka #desi
+Kumar Sanu - Dheere Dhheere Se Meri Zindagi Mein Aana #desi
+Kumar Sanu - Tu Meri Zindagi Hai #desi
+Kumar Sanu - Do Dil Mil Rahe Hai #desi
+Kumar Sanu - Dil Ne Yeh Kaha Hain Dil Se #desi
+Kumar Sanu - Jalwa #desi
+Kumar Sanu - Humko Tumse Pyaar Hai #desi
+Kumar Sanu - Teri Chunnariya #desi
+Maroon 5 - Priceless
+Maroon 5 - All Night
+Maroon 5 - Heroine
+Maroon 5 - Lost
+Maroon 5 - Nobody's Love
+Maroon 5 - Feelings

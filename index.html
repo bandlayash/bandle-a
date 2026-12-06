@@ -12,7 +12,8 @@
     const get = k => JSON.parse(localStorage.getItem('unmix.' + k));
     const theme = get('theme');
     document.documentElement.dataset.theme = theme && theme !== 'light' ? theme : 'dark';
-    document.documentElement.dataset.mode = get('akul') && get('akulUnlocked') ? 'akul' : get('freak') ? 'freak' : '';
+    const pack = get('pack') ?? (get('freak') ? 'freak' : '');
+    document.documentElement.dataset.mode = get('akul') && get('akulUnlocked') ? 'akul' : pack === 'freak' || pack === 'desi' ? pack : '';
   } catch {}
 </script>
 <style>
@@ -72,25 +73,25 @@
     --drums: #ff006e; --bass: #ffbe0b; --other: #00f5d4; --vocals: #8338ec;
     --good: #00f5d4; --bad: #ff006e;
   }
-  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]) body::before {
+  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]):not([data-mode="desi"]) body::before {
     content: ""; position: fixed; inset: -25%; z-index: -1; pointer-events: none;
     background: conic-gradient(from 0deg, #ff006e, #fb5607, #ffbe0b, #8ac926, #00f5d4, #3a86ff, #8338ec, #ff006e);
     filter: blur(90px) saturate(1.5); opacity: .5; animation: faraz-spin 20s linear infinite;
   }
-  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]) h1 {
+  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]):not([data-mode="desi"]) h1 {
     background: linear-gradient(90deg, #ff006e, #fb5607, #ffbe0b, #8ac926, #00f5d4, #3a86ff, #8338ec, #ff006e) 0 0 / 200% 100%;
     -webkit-background-clip: text; background-clip: text; color: transparent; animation: faraz-slide 6s linear infinite;
   }
-  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]) .btn.primary {
+  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]):not([data-mode="desi"]) .btn.primary {
     background: linear-gradient(90deg, #ff006e, #ffbe0b, #00f5d4, #8338ec) 0 0 / 200% 100%; border-color: transparent; color: #12021f;
     animation: faraz-slide 5s linear infinite;
   }
-  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]) .chip[aria-pressed="true"]:not(.freak):nth-child(6n+1) { background: #ff006e; border-color: #ff006e; color: #fff; }
-  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]) .chip[aria-pressed="true"]:not(.freak):nth-child(6n+2) { background: #fb5607; border-color: #fb5607; color: #fff; }
-  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]) .chip[aria-pressed="true"]:not(.freak):nth-child(6n+3) { background: #ffbe0b; border-color: #ffbe0b; color: #1a0533; }
-  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]) .chip[aria-pressed="true"]:not(.freak):nth-child(6n+4) { background: #8ac926; border-color: #8ac926; color: #1a0533; }
-  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]) .chip[aria-pressed="true"]:not(.freak):nth-child(6n+5) { background: #00f5d4; border-color: #00f5d4; color: #1a0533; }
-  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]) .chip[aria-pressed="true"]:not(.freak):nth-child(6n+6) { background: #8338ec; border-color: #8338ec; color: #fff; }
+  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]):not([data-mode="desi"]) .chip[aria-pressed="true"]:not(.freak):nth-child(6n+1) { background: #ff006e; border-color: #ff006e; color: #fff; }
+  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]):not([data-mode="desi"]) .chip[aria-pressed="true"]:not(.freak):nth-child(6n+2) { background: #fb5607; border-color: #fb5607; color: #fff; }
+  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]):not([data-mode="desi"]) .chip[aria-pressed="true"]:not(.freak):nth-child(6n+3) { background: #ffbe0b; border-color: #ffbe0b; color: #1a0533; }
+  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]):not([data-mode="desi"]) .chip[aria-pressed="true"]:not(.freak):nth-child(6n+4) { background: #8ac926; border-color: #8ac926; color: #1a0533; }
+  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]):not([data-mode="desi"]) .chip[aria-pressed="true"]:not(.freak):nth-child(6n+5) { background: #00f5d4; border-color: #00f5d4; color: #1a0533; }
+  html[data-theme="faraz"]:not([data-mode="freak"]):not([data-mode="akul"]):not([data-mode="desi"]) .chip[aria-pressed="true"]:not(.freak):nth-child(6n+6) { background: #8338ec; border-color: #8338ec; color: #fff; }
   html[data-theme="faraz"] #stage { box-shadow: 0 0 0 1px rgba(255,255,255,.06), 0 0 2.5rem rgba(131,56,236,.35); }
   @keyframes faraz-spin { to { transform: rotate(360deg); } }
   @keyframes faraz-slide { to { background-position: 200% 0; } }
@@ -112,6 +113,30 @@
     --drums: #ffe14d; --bass: #ff4fa3; --other: #2de2e6; --vocals: #b4ff39;
     --good: #b4ff39; --bad: #ff4fa3;
   }
+  /* Desi: marigold, saffron, rani pink and peacock green on a deep maroon, over a faint rangoli,
+     with a marigold toran (garland) strung along the top of the page. It is both a look you can pick and
+     what Desi mode always wears; Freak and Akul (below) still win over the look. */
+  [data-theme="desi"], [data-mode="desi"] {
+    --bg: #1c0810;
+    --bgimg: radial-gradient(1000px 620px at 50% -18%, #6a2408 0, transparent 65%), radial-gradient(800px 600px at 105% 105%, #46103f 0, transparent 60%), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E %3Cg fill='none' stroke='%23ffb000' stroke-opacity='.08' stroke-width='1.3'%3E %3Ccircle cx='70' cy='70' r='7'/%3E%3Ccircle cx='70' cy='70' r='19'/%3E %3Cpath d='M70 34q11 17 0 36q-11-19 0-36zM70 106q11-17 0-36q-11 19 0 36zM34 70q17-11 36 0q-19 11-36 0zM106 70q-17-11-36 0q19 11 36 0z'/%3E %3Cpath d='M45 45q19 4 25 25q-21-6-25-25zM95 95q-19-4-25-25q21 6 25 25zM95 45q-4 19-25 25q6-21 25-25zM45 95q4-19 25-25q-6 21-25 25z'/%3E %3C/g%3E %3Cg fill='%23ff7a1a' fill-opacity='.09'%3E%3Ccircle cx='0' cy='0' r='4'/%3E%3Ccircle cx='140' cy='0' r='4'/%3E%3Ccircle cx='0' cy='140' r='4'/%3E%3Ccircle cx='140' cy='140' r='4'/%3E %3Ccircle cx='70' cy='0' r='2'/%3E%3Ccircle cx='0' cy='70' r='2'/%3E%3Ccircle cx='140' cy='70' r='2'/%3E%3Ccircle cx='70' cy='140' r='2'/%3E%3C/g%3E %3C/svg%3E");
+    --panel: rgba(40,12,22,.88); --line: #522433; --hover: #b05a1c; --text: #fff3df; --dim: #d8a88a;
+    --pop: #2e0e1b; --sel: #4d1b2b; --veil: rgba(40,12,22,.95);
+    --primary: #ffb000; --onprimary: #2a0a00; --accent: #ff8f1f;
+    --drums: #ffb000; --bass: #e8336d; --other: #1fb5a5; --vocals: #ff7a1a;
+    --good: #ffc93c; --bad: #e8336d;
+  }
+  html[data-mode="desi"] body, html[data-theme="desi"]:not([data-mode="freak"]):not([data-mode="akul"]) body { padding-top: 26px; }
+  html[data-mode="desi"] body::after, html[data-theme="desi"]:not([data-mode="freak"]):not([data-mode="akul"]) body::after {
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 40px; pointer-events: none; z-index: 1;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='40' viewBox='0 0 72 40'%3E %3Cpath d='M0 5Q36 17 72 5' stroke='%238a4a12' stroke-width='1.2' fill='none'/%3E %3Cg stroke-width='2.2' stroke-dasharray='1.6 1.1'%3E %3Ccircle cx='5' cy='6' r='5.6' fill='%23ff9800' stroke='%23ffb74d'/%3E%3Ccircle cx='20' cy='10.4' r='5.6' fill='%23ffc107' stroke='%23ffe082'/%3E %3Ccircle cx='36' cy='12' r='6' fill='%23ff9800' stroke='%23ffb74d'/%3E%3Ccircle cx='52' cy='10.4' r='5.6' fill='%23ffc107' stroke='%23ffe082'/%3E %3Ccircle cx='67' cy='6' r='5.6' fill='%23ff9800' stroke='%23ffb74d'/%3E%3C/g%3E %3Cg fill='%23b4400a'%3E%3Ccircle cx='5' cy='6' r='1.8'/%3E%3Ccircle cx='36' cy='12' r='2'/%3E%3Ccircle cx='67' cy='6' r='1.8'/%3E%3C/g%3E %3Cg fill='%23e08600'%3E%3Ccircle cx='20' cy='10.4' r='1.8'/%3E%3Ccircle cx='52' cy='10.4' r='1.8'/%3E%3C/g%3E %3Ccircle cx='36' cy='20' r='2' fill='%23e8336d'/%3E %3Cpath d='M36 22q6 7 0 16q-6-9 0-16z' fill='%232f9e55'/%3E%3Cpath d='M36 23v14' stroke='%231d6b38' stroke-width='.8'/%3E %3C/svg%3E") repeat-x 0 0 / 72px 40px;
+  }
+  html[data-mode="desi"] h1, html[data-theme="desi"]:not([data-mode="freak"]):not([data-mode="akul"]) h1 {
+    font-family: "Yatra One", -apple-system, sans-serif; font-weight: 400; letter-spacing: 0;
+    background: linear-gradient(90deg, #ffc93c, #ff8f1f 45%, #e8336d); -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  html[data-mode="desi"] .chip[aria-pressed="true"], html[data-theme="desi"]:not([data-mode="freak"]):not([data-mode="akul"]) .chip[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--onprimary); }
+  html[data-mode="desi"] .chip.pick[aria-pressed="false"], html[data-theme="desi"]:not([data-mode="freak"]):not([data-mode="akul"]) .chip.pick[aria-pressed="false"] { color: var(--text); }
+  html[data-mode="desi"] #stage, html[data-theme="desi"]:not([data-mode="freak"]):not([data-mode="akul"]) #stage { box-shadow: 0 0 0 1px rgba(255,176,0,.12), 0 0 2.5rem rgba(255,122,26,.18); }
   /* Freak and Akul modes override whichever scheme is picked */
   [data-mode="freak"], [data-mode="akul"] {
     --bg: #120306; --bgimg: radial-gradient(1000px 600px at 50% -20%, #4a0612 0, transparent 70%);
@@ -178,6 +203,43 @@
   .searchbox { width: min(22rem, 100%); padding: .625rem .875rem; margin-bottom: .75rem; border-radius: .625rem; border: 1px solid var(--line); background: var(--panel); color: var(--text); font: inherit; font-size: max(16px, .9375rem); }  /* under 16px, iPhones zoom the page on focus */
   .searchbox::placeholder { color: var(--dim); }
   .chip { padding: .5rem .9375rem; border-radius: 999px; border: 1px solid var(--line); font-size: 1rem; color: var(--dim); }
+  /* artists, grouped by genre into sections that fold away */
+  .agroups { display: grid; gap: .5rem; }
+  .agroup { border: 1px solid var(--line); border-radius: .875rem; background: var(--panel); min-width: 0; }
+  .agroup > summary { list-style: none; display: flex; align-items: center; gap: .625rem; padding: .6875rem .875rem; cursor: pointer; min-width: 0; }
+  .agroup > summary::-webkit-details-marker { display: none; }
+  .agroup > summary::before { content: ""; width: .4375rem; height: .4375rem; flex: none; margin: 0 .125rem 0 .0625rem;
+    border-right: 2px solid var(--dim); border-bottom: 2px solid var(--dim); transform: rotate(-45deg); transition: transform .15s; }
+  .agroup[open] > summary::before { transform: rotate(45deg); }
+  .agroup .gname { font-weight: 600; flex: none; }
+  .agroup .gcount { font: .8125rem var(--mono); color: var(--dim); flex: none; }
+  .agroup .gcount.none { opacity: .6; }
+  .agroup .gpeek { flex: 1; min-width: 0; color: var(--dim); font-size: .875rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .agroup[open] .gpeek { visibility: hidden; }
+  .agroup .gacts { display: flex; gap: .75rem; margin-left: auto; flex: none; font: .8125rem var(--mono); }
+  .agroup .gacts button { color: var(--dim); text-decoration: underline; text-underline-offset: 3px; padding: .125rem 0; }
+  .agroup .gacts button:hover { color: var(--text); }
+  .agroup .chips { padding: .125rem .875rem .875rem; gap: .375rem; }
+  .agroup .chip { font-size: .9375rem; padding: .375rem .75rem; }
+  /* search box + Sections / List switch */
+  .artistbar { display: flex; flex-wrap: wrap; align-items: center; gap: .625rem .75rem; margin-bottom: .75rem; }
+  .artistbar .searchbox { margin: 0; flex: 1 1 14rem; max-width: 22rem; }
+  .artistbar .seg button { padding: .375rem .75rem; font-size: .875rem; }
+  /* list view: one scrolling box, A to Z, a letter heading that sticks while its artists go by */
+  .alist { list-style: none; margin: 0; padding: 0 0 .25rem; max-height: min(26rem, 55vh); overflow-y: auto; overscroll-behavior: contain;
+    border: 1px solid var(--line); border-radius: .875rem; background: var(--panel); scrollbar-width: thin; }
+  .alist .letter { position: sticky; top: 0; z-index: 1; padding: .375rem .875rem .25rem; background: var(--pop);
+    font: .75rem var(--mono); color: var(--dim); letter-spacing: .08em; border-bottom: 1px solid var(--line); }
+  .arow { width: 100%; display: flex; align-items: center; gap: .75rem; padding: .5rem .875rem; text-align: left; font-size: 1rem; }
+  .arow:hover { background: var(--sel); }
+  .arow .box { width: 1.125rem; height: 1.125rem; flex: none; border-radius: .3125rem; border: 2px solid var(--dim); display: grid; place-items: center; }
+  .arow[aria-pressed="true"] .box { background: var(--accent); border-color: var(--accent); }
+  .arow[aria-pressed="true"] .box::after { content: ""; width: .3125rem; height: .5625rem; margin-top: -2px; border: solid var(--onprimary); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .arow[aria-pressed="false"] .aname { color: var(--dim); }
+  .arow .aname { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .arow .agen { font: .75rem var(--mono); color: var(--dim); white-space: nowrap; }
+  .alist.onegroup .agen { display: none; }
+  .arow .acount { font: .8125rem var(--mono); color: var(--dim); min-width: 2.25rem; text-align: right; }
   .chip small { font: .75rem var(--mono); margin-left: .4375rem; opacity: .6; }
   .chip[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: var(--bg); }
   .chip[aria-pressed="false"] { text-decoration: line-through; }
@@ -185,6 +247,9 @@
   .chip.freak { border-color: #ff2e4d; color: #ff5c75; text-decoration: none; }
   .chip.freak[aria-pressed="true"] { background: #ff2e4d; border-color: #ff2e4d; color: #fff; }
   .chip.freak[aria-pressed="false"] small { display: inline; }
+  /* theme chips are a pick-one, so an unpicked one isn't "switched off" */
+  .chip.pick[aria-pressed="false"] { text-decoration: none; color: var(--text); }
+  .chip.pick[aria-pressed="false"] small { display: inline; }
   .startrow { display: flex; align-items: center; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; }
   .best { color: var(--text); }
   .heardline { margin: .875rem 0 0; }
@@ -244,7 +309,17 @@
     #game { grid-template-columns: minmax(18rem, 22rem) minmax(0, 1fr); gap: 1.75rem; }
   }
   @media (max-width: 760px) {
-    #game { grid-template-columns: minmax(0, 1fr); grid-template-areas: "board" "guess" "roster"; gap: 1.25rem; }
+    /* one column, guess box first: its results then sit above the on-screen keyboard instead of under it */
+    #game { grid-template-columns: minmax(0, 1fr); grid-template-areas: "guess" "board" "roster"; gap: 1.25rem; }
+    #guessing { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+    #guessing .colhead { margin: 0; }
+    #guessing .field, #wrong { grid-column: 1 / -1; }
+    #skipBtn { grid-row: 1; grid-column: 2; padding: .375rem .75rem; font-size: .875rem; }
+    #suggest { max-height: 15rem; }
+    /* the options are a long scroll on a phone, so Start stays pinned to the bottom of the screen */
+    #start .startrow { position: sticky; bottom: 0; z-index: 5; gap: .375rem 1rem; margin: 1.5rem -1rem 0;
+      padding: .75rem 1rem calc(.75rem + env(safe-area-inset-bottom)); background: var(--veil);
+      -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-top: 1px solid var(--line); }
   }
 
   /* ---- stage ---- */
@@ -262,6 +337,8 @@
   .lane[data-state="locked"] .wave { background: repeating-linear-gradient(-45deg, transparent 0 .5rem, rgba(128,128,128,.06) .5rem 1rem); }
   .lane[data-state="on"] .tag { color: var(--c); }
   .lane[data-state="muted"] .tag { color: var(--dim); text-decoration: line-through; }
+  #lanes.solo .lane { height: calc(var(--lane) * 2.2); }  /* snippets: one lane for the whole clip */
+  #lanes.solo .tag { cursor: default; opacity: 1; }
   #scrub { position: absolute; left: var(--tagw); right: 0; top: 0; bottom: 0; cursor: pointer; touch-action: none; }
   #scrub.dragging { cursor: grabbing; }
   #playhead { position: absolute; top: 0; bottom: 0; left: 0; width: 2px; margin-left: -1px; background: var(--text); pointer-events: none; will-change: transform; }
@@ -283,7 +360,12 @@
   @keyframes bounce { 0%, 100% { height: .5rem; } 50% { height: 2rem; } }
   @media (prefers-reduced-motion: reduce) { .bars span { animation: none; height: 1.125rem; } }
 
-  .transport { display: flex; align-items: center; gap: .75rem; margin: 1.125rem 0; }
+  .transport { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; margin: 1.125rem 0; }
+  .btn.icon[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+  #playBtn.nudge { animation: nudge 1.6s ease-in-out infinite; }
+  @keyframes nudge { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--primary) 55%, transparent); } 60% { box-shadow: 0 0 0 .6rem transparent; } }
+  @media (prefers-reduced-motion: reduce) { #playBtn.nudge { animation: none; } }
+  #scrub.stretch { cursor: ew-resize; }
   .btn.icon { width: 3.5rem; height: 3.25rem; padding: 0; display: grid; place-items: center; flex: none; }
   .btn.icon svg { display: block; width: 1.375rem; height: 1.375rem; }
   .worth { margin-left: auto; text-align: right; font: .875rem var(--mono); color: var(--dim); line-height: 1.3; white-space: nowrap; }
@@ -305,6 +387,7 @@
   #suggest li span { color: var(--dim); display: block; font-size: .875rem; overflow: hidden; text-overflow: ellipsis; }  /* artist · year on its own line */
   #suggest li { padding-top: .5rem; padding-bottom: .5rem; line-height: 1.3; }
   #suggest li[aria-selected="true"] { background: var(--sel); }
+  #suggest li.tried { opacity: .45; text-decoration: line-through; cursor: default; }
   .thumb { width: 2.5rem; height: 2.5rem; border-radius: .375rem; object-fit: cover; flex: none; background: var(--line); }
   .songtext { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   #wrong { display: flex; flex-wrap: wrap; gap: .5rem; }
@@ -388,7 +471,9 @@
 
   /* phones: a step smaller so everything still fits a 375px screen */
   @media (max-width: 480px) {
-    :root { font-size: 100%; --tagw: 7rem; --lane: 4.5rem; }
+    :root { font-size: 100%; --tagw: 6.5rem; --lane: 3.5rem; }
+    header { gap: .5rem; margin-bottom: 1rem; }
+    header:has(#hud:not([hidden])) .modetag { display: none; }  /* no room beside the score */
     .wrap { padding: 1.25rem 1rem 3rem; }
     h1 { font-size: 1.375rem; }
     .iconbtn { width: 2.25rem; height: 2.25rem; }
@@ -404,6 +489,9 @@
     .worth { font-size: .75rem; }
     .worth b { font-size: 1.3125rem; }
     .chip { font-size: .9375rem; padding: .4375rem .8125rem; }
+    .agroup .gpeek { display: none; }
+    .agroup .chips { padding: .125rem .625rem .75rem; }
+    .agroup > summary { padding: .625rem .75rem; }
     #guess { padding: .8125rem .875rem; }
     #suggest li { font-size: 1rem; }
     #reveal { grid-template-columns: 6rem minmax(0, 1fr); align-items: center; }
@@ -449,17 +537,31 @@
   <section id="start">
     <p class="lede" id="lede"></p>
 
+    <div class="opt">
+      <h2>Game</h2>
+      <div class="seg" id="games"></div>
+      <p class="status hint" id="gameHint"></p>
+    </div>
+    <div class="opt" id="packOpt">
+      <h2>Themes <button class="push" id="packNone">none</button></h2>
+      <div class="chips" id="packs"></div>
+    </div>
     <div class="opt" id="genreOpt">
       <h2>Genres <button class="push" id="genreAll">all</button><button id="genreNone">none</button></h2>
       <div class="chips" id="genres"></div>
     </div>
     <div class="opt" id="artistOpt">
-      <h2>Artists <button class="push" id="allBtn">all</button><button id="noneBtn">none</button></h2>
-      <input id="artistSearch" class="searchbox" type="search" placeholder="Search artists…" autocomplete="off" spellcheck="false" aria-label="Search artists">
+      <h2><span id="artistHead">Artists</span> <button class="push" id="allBtn">all</button><button id="noneBtn">none</button></h2>
+      <div class="artistbar">
+        <input id="artistSearch" class="searchbox" type="search" placeholder="Search artists…" autocomplete="off" spellcheck="false" aria-label="Search artists">
+        <div class="seg" id="artistView" role="group" aria-label="How to show the artists">
+          <button type="button" data-view="sections">Sections</button><button type="button" data-view="list">List</button>
+        </div>
+      </div>
       <div class="chips" id="artists"></div>
       <p class="status" id="artistEmpty" hidden>No artist matches that.</p>
     </div>
-    <div class="opt">
+    <div class="opt" id="yearOpt">
       <h2>Release years <span class="yearlabel" id="yearLabel"></span></h2>
       <div class="range">
         <div class="rail"></div><div class="fill" id="yearFill"></div>
@@ -539,6 +641,9 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 5h2.5v14H5zM19.5 5.2v13.6L9 12z"/></svg>
       </button>
       <button class="btn primary icon" id="playBtn" aria-label="Play"></button>
+      <button class="btn icon" id="loopBtn" title="Loop" aria-label="Loop" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M17 3l3 3-3 3M4 11V9a3 3 0 0 1 3-3h13M7 21l-3-3 3-3M20 13v2a3 3 0 0 1-3 3H4"/></svg>
+      </button>
       <button class="btn" id="addBtn"></button>
       <div class="worth"><b id="worth">10,000</b>points left</div>
     </div>
@@ -599,7 +704,7 @@
 <canvas id="confetti" aria-hidden="true"></canvas>
 <div id="tip" role="tooltip" hidden></div>
 
-<script src="songs.js?v=5a8b88a9"></script>
+<script src="songs.js?v=63d2bed4"></script>
 <script type="module">
 const SONGS = window.SONGS || [];
 const PARTS = [
@@ -607,19 +712,29 @@ const PARTS = [
   { key: 'other', label: 'Instruments' }, { key: 'vocals', label: 'Vocals' },
 ];
 const RUN_LENGTH = 5, START_WORTH = 10000, PART_COST = 2000, WRONG_COST = 500;
+// Snippets game: how many seconds of the clip you can hear at each step (the last step is the whole clip),
+// and what a song is still worth once you've unlocked all of it.
+const SNIP_STOPS = [0.1, 0.5, 1, 2, 4, 8, 15], SNIP_FLOOR = 3000;
+const GAMES = [
+  ['layers', 'Layers', 'Drums first, then bass, instruments and vocals. Splitting songs needs a one-time 180 MB download and works best on a computer.'],
+  ['snip', 'Snippets', 'You get the first tenth of a second of the clip and unlock more as you need it. Nothing to download, so it starts instantly, phones included.'],
+];
 const RANKS = {
   normal: [[45000, 'Perfect pitch'], [35000, 'Session pro'], [25000, 'Crate digger'], [15000, 'Radio listener'], [1, 'Needs the lyric sheet'], [0, 'Heard nothing']],
   freak: [[45000, 'Certified freak'], [35000, 'Freak of the week'], [25000, 'Late-night texter'], [15000, 'Shy but curious'], [1, 'Lights stay on'], [0, 'Abstinent']],
   akul: [[45000, 'This says a lot about society'], [35000, 'XO for life'], [25000, 'House of Balloons regular'], [15000, 'Kiss Land tourist'], [1, 'Starboy in training'], [0, 'Has never heard of Abel']],
+  desi: [[45000, 'Playback legend'], [35000, 'Filmfare winner'], [25000, 'Antakshari captain'], [15000, 'Sangeet regular'], [1, 'Only knows the hook step'], [0, 'Skipped every wedding']],
 };
 const LEDES = {
   normal: 'Name the song from as few layers as you can. Drums first, then bass, instruments and vocals.',
   freak: 'Freak mode. Bedroom R&B only: slow jams, grown-folks lyrics, lights down low. Name it before the singer starts begging.',
   akul: 'Akul mode. Nothing but The Weeknd at his freakiest. This says a lot about society.',
+  desi: 'Desi mode. Bollywood, Tollywood and Punjabi hits: Rahman, Arijit, DSP and friends.',
+  snip: 'Name the song from the shortest snippet you can. You start with a tenth of a second.',
 };
 const THEMES = [['dark', 'Dark'], ['mono', 'Mono'], ['vivid', 'Vivid'], ['ocean', 'Ocean'], ['sunset', 'Sunset'],
-                ['forest', 'Forest'], ['midnight', 'Midnight'], ['faraz', 'Faraz']];
-const GENRE_ORDER = ['Rap', 'R&B', 'Pop', 'House/EDM', 'Rock'];
+                ['forest', 'Forest'], ['midnight', 'Midnight'], ['faraz', 'Faraz'], ['desi', 'Desi']];
+const GENRE_ORDER = ['Rap', 'R&B', 'Pop', 'House/EDM', 'Rock', 'Desi'];
 // SHA-256 of the site password and of the secret phrase (normalised), so neither appears in the page.
 const GATE_HASH = 'f0815a2e66a651a39518680e4dc7ce3fd988cb7860ccea7c04f368b53def337c';
 const AKUL_HASH = '61bcf2e2a22d5bf162be071c3aaca6a39c148555a22a91af6350056fbe2a7c6d';
@@ -643,26 +758,33 @@ function setStatus(text, isError = false) {
 }
 
 /* ---------- separation engine: runs in worker.js so the page never stalls ---------- */
-let ctx, worker, engineReady, jobId = 0;
+let ctx, worker, engineReady, jobId = 0, cpuOnly = false, engineTried = false;
 const jobs = new Map();
 const audio = () => ctx ??= new AudioContext({ sampleRate: 44100 });
 
 function engine() {
   return engineReady ??= new Promise((resolve, reject) => {
-    worker = new Worker('worker.js?v=3', { type: 'module' });
+    worker = new Worker('worker.js?v=8', { type: 'module' });
     worker.onmessage = ({ data: m }) => {
       const job = jobs.get(m.id);
       if (m.type === 'status') setStatus(m.text);
-      else if (m.type === 'backend') $('gpuNote').hidden = m.backend !== 'wasm';  // CPU mode: warn that it's slower
+      else if (m.type === 'backend') { cpuOnly = m.backend === 'wasm'; $('gpuNote').hidden = !cpuOnly || prefs.game !== 'layers'; }  // CPU mode: warn that it's slower
       else if (m.type === 'ready') { setStatus('Ready.'); resolve(); }
       else if (m.type === 'fatal') reject(new Error(m.message));
       else if (m.type === 'progress') job?.progress(m.p);
-      else if (m.type === 'done') { jobs.delete(m.id); job?.resolve(m); }
+      else if (m.type === 'done') { jobs.delete(m.id); job?.resolve(m); if (m.ms) console.debug('split timing (ms) ' + JSON.stringify(m.ms)); }
       else if (m.type === 'error') { jobs.delete(m.id); job?.reject(new Error(m.message)); }
     };
     worker.onerror = e => reject(new Error(e.message || 'The audio engine failed to start'));
-    worker.postMessage({ type: 'load' });
+    worker.postMessage({ type: 'load', lean: matchMedia('(pointer: coarse)').matches });
   }).catch(err => { engineReady = null; worker?.terminate(); worker = null; throw err; });
+}
+
+// The model is only needed for the Layers game, so it is fetched the first time that game is picked.
+function warmEngine() {
+  if (engineTried || !SONGS.length) return;
+  engineTried = true;
+  engine().catch(err => setStatus(`Couldn't load the separation model: ${err.message}`, true));
 }
 
 function separate(left, right, progress) {
@@ -704,8 +826,23 @@ async function fetchPreview(song) {
   return res.arrayBuffer();
 }
 
-/* Fetch a song's 30s preview and split it into four AudioBuffers. */
-async function prepare(song) {
+/* Snippets game: the preview as it is, no splitting. */
+async function prepareClip(song) {
+  setStatus('Fetching clip…');
+  const buffer = await audio().decodeAudioData(await fetchPreview(song));
+  const L = buffer.getChannelData(0), R = buffer.numberOfChannels > 1 ? buffer.getChannelData(1) : L, peaks = new Float32Array(800);
+  for (let b = 0; b < peaks.length; b++) {
+    let m = 0;
+    for (let i = Math.floor(b * L.length / peaks.length), e = Math.floor((b + 1) * L.length / peaks.length); i < e; i += 4) m = Math.max(m, Math.abs(L[i]), Math.abs(R[i]));
+    peaks[b] = m;
+  }
+  if (song.art) new Image().src = song.art;
+  return { song, stems: [{ buffer, peaks, audible: true }], duration: buffer.duration };
+}
+const prepare = (song, game) => game === 'snip' ? prepareClip(song) : prepareStems(song);
+
+/* Layers game: fetch a song's 30s preview and split it into four AudioBuffers. */
+async function prepareStems(song) {
   await engine();
   setStatus('Fetching clip…');
   const clip = await audio().decodeAudioData(await fetchPreview(song));
@@ -726,7 +863,9 @@ async function prepare(song) {
 /* ---------- player ---------- */
 const player = { nodes: [], gains: [], playing: false, startedAt: 0, offset: 0, track: null };
 
+let loopTimer;
 function stopAudio() {
+  clearTimeout(loopTimer);
   for (const n of player.nodes) { n.onended = null; try { n.stop(); } catch {} }
   player.nodes = []; player.gains = []; player.playing = false;
 }
@@ -742,25 +881,37 @@ function heardTime() {
   }
   return fallback;
 }
+// Where playback stops: the end of the clip, or the end of the snippet you've unlocked so far.
+const playEnd = () => round && round.limit != null && !round.done ? Math.min(round.limit, player.track.duration) : player.track.duration;
 function position() {
   if (!player.track) return 0;
   if (!player.playing) return player.offset;
-  return Math.min(player.track.duration, player.offset + Math.max(0, heardTime() - player.startedAt));
+  return Math.min(playEnd(), player.offset + Math.max(0, heardTime() - player.startedAt));
 }
 function play(from = player.offset) {
   if (!player.track) return;
+  if (round) round.started = true;
   stopAudio();
   audio().resume();
-  if (from >= player.track.duration - 0.05) from = 0;
+  const end = playEnd(), cut = end < player.track.duration;
+  if (from >= end - Math.min(0.05, end / 2)) from = 0;
   const when = ctx.currentTime + 0.03;
   player.track.stems.forEach((stem, i) => {
     const src = ctx.createBufferSource(), gain = ctx.createGain();
     src.buffer = stem.buffer; gain.gain.value = audibleNow(i) ? 1 : 0;
     src.connect(gain).connect(ctx.destination);
-    src.start(when, from);
+    if (cut) {  // a snippet: stop at its end, with a few milliseconds of fade so it doesn't click
+      src.start(when, from, end - from);
+      gain.gain.setValueAtTime(1, when + Math.max(0, end - from - 0.008));
+      gain.gain.linearRampToValueAtTime(0, when + end - from);
+    } else src.start(when, from);
     player.nodes.push(src); player.gains.push(gain);
   });
-  player.nodes[0].onended = () => { player.offset = 0; player.playing = false; renderTransport(); drawHead(); };
+  player.nodes[0].onended = () => {
+    player.offset = 0; player.playing = false; renderTransport(); drawHead();
+    // Loop: start over (after a short breath when the snippet is tiny, so it doesn't machine-gun).
+    if (prefs.loop) loopTimer = setTimeout(() => play(0), end < 1.5 ? 450 : 0);
+  };
   player.offset = from; player.startedAt = when; player.playing = true;
   renderTransport(); tick();
 }
@@ -783,10 +934,27 @@ function tick() {
   });
 }
 
-/* Click or drag anywhere on the waveforms to move the cursor; playback resumes from where you let go. */
+/* Click or drag anywhere on the waveforms to move the cursor; playback resumes from where you let go.
+   Snippets: dragging past the part you've unlocked unlocks up to there instead, with the points it costs
+   shown as you drag (letting go plays the longer snippet from the top). Drag back and it shrinks again,
+   but never below what you'd already unlocked. A plain tap past the unlocked part does nothing, so a stray
+   tap can't cost you points; it takes a drag. */
+const snipOpen = () => !!round && round.limit != null && !round.done;
+let downX = 0, farTap = false;
 function scrubTime(e) {
   const box = $('scrub').getBoundingClientRect();
   return Math.min(1, Math.max(0, (e.clientX - box.left) / box.width)) * player.track.duration;
+}
+function scrubTo(e) {
+  let t = scrubTime(e);
+  if (farTap && Math.abs(e.clientX - downX) < 6) t = Math.min(t, round.base);  // not a drag (yet)
+  else farTap = false;
+  if (!snipOpen()) return drawHead(player.offset = Math.min(playEnd(), t));
+  const d = player.track.duration;
+  const len = t <= round.base ? round.base : t >= d - 0.3 ? d : Math.max(round.base, Math.ceil(t * 10) / 10);
+  $('scrub').classList.toggle('stretch', len > round.base);
+  if (len !== round.limit) { round.limit = len; renderLanes(); renderTransport(); }
+  drawHead(player.offset = Math.min(t, len));
 }
 $('scrub').addEventListener('pointerdown', e => {
   if (!player.track || e.button !== 0) return;
@@ -794,19 +962,24 @@ $('scrub').addEventListener('pointerdown', e => {
   try { $('scrub').setPointerCapture(e.pointerId); } catch {}  // keep the drag going outside the box
   $('scrub').classList.add('dragging');
   drag = true; stopAudio();
-  drawHead(player.offset = scrubTime(e));
+  if (snipOpen()) {
+    round.base = round.limit;
+    const box = $('scrub').getBoundingClientRect();
+    downX = e.clientX;
+    farTap = e.clientX - (box.left + box.width * round.base / player.track.duration) > 16;
+  }
+  scrubTo(e);
 });
-$('scrub').addEventListener('pointermove', e => { if (drag) drawHead(player.offset = scrubTime(e)); });
-$('scrub').addEventListener('pointerup', e => {
+$('scrub').addEventListener('pointermove', e => { if (drag) scrubTo(e); });
+function endDrag(e) {
   if (!drag) return;
-  drag = false; $('scrub').classList.remove('dragging');
-  play(scrubTime(e));
-});
-$('scrub').addEventListener('pointercancel', () => {
-  if (!drag) return;
-  drag = false; $('scrub').classList.remove('dragging');
+  drag = false; $('scrub').classList.remove('dragging', 'stretch');
+  if (e) scrubTo(e);
+  if (snipOpen() && round.limit > round.base) { round.paid++; return play(0); }  // stretched: hear it from the top
   play(player.offset);
-});
+}
+$('scrub').addEventListener('pointerup', endDrag);
+$('scrub').addEventListener('pointercancel', () => endDrag());
 
 /* ---------- song pool: modes and filters ---------- */
 const tagged = (s, t) => !!s.tags?.includes(t);
@@ -817,35 +990,109 @@ const has = (s, name) => who(s).has(norm(name));
 const titleKey = s => s.titleKey ??= norm(s.title.replace(/\s*[([].*?[)\]]/g, '').replace(/\s+-\s+.*$/, '')).replace(/\s+/g, '');
 const sameSong = (a, b) => a.id === b.id || (titleKey(a) === titleKey(b) && [...who(a)].some(n => who(b).has(n)));
 // Artists get a chip if they have at least one song outside the special (#freak / #akul) lists.
-const ARTISTS = [...new Set(SONGS.filter(s => !s.tags?.length).map(s => s.artist))]
+// #desi songs count too: they get the Desi genre, whatever Apple files them under (Bollywood, Tollywood,
+// Punjabi, hip-hop...), so the genre chips can take them in or out as a group.
+SONGS.forEach(s => { if (tagged(s, 'desi')) s.genre = 'Desi'; });
+const ARTISTS = [...new Set(SONGS.filter(s => !s.tags?.some(t => t !== 'desi')).map(s => s.artist))]
   .sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' }));
+// Artists with only Desi songs; they join the regular list switched off (see below).
+const DESI_ONLY = new Set(ARTISTS.filter(a => SONGS.every(s => s.artist !== a || tagged(s, 'desi'))));
+// Each artist's section on the start screen: the genre most of their own songs are in.
+const ARTIST_GENRE = new Map();
+{
+  const tally = new Map();
+  for (const s of SONGS) {
+    const t = tally.get(s.artist) ?? tally.set(s.artist, new Map()).get(s.artist), g = s.genre || 'Pop';
+    t.set(g, (t.get(g) || 0) + 1);
+  }
+  for (const [a, t] of tally) ARTIST_GENRE.set(a, [...t].sort((x, y) => y[1] - x[1])[0][0]);
+}
+const GROUP_ORDER = ['Rap', 'Underground', 'R&B', 'Pop', 'House/EDM', 'Rock', 'Desi'];
+const GROUP_LABELS = { 'House/EDM': 'EDM & House', Underground: 'Underground Rap' };
 const MAIN = SONGS.filter(s => ARTISTS.some(a => has(s, a)));
 const GENRES = GENRE_ORDER.filter(g => MAIN.some(s => (s.genre || 'Pop') === g));
 const YEAR_MIN = Math.min(...SONGS.map(s => s.year)), YEAR_MAX = Math.max(...SONGS.map(s => s.year));
+
+/* Themes: ready-made pools you can pick instead of choosing genres and artists yourself.
+   - `tag` themes hold the songs marked "#tag" in songs.txt (they stay out of normal runs unless the artist has a chip).
+   - the others are cut from the main pool: a span of years, narrowed to some artists and/or genres.
+   To add one, add a line here; themes with no songs are left out. */
+const PACKS = [
+  { key: 'ug20', label: '2020s Underground Rap', years: [2020, 2099],
+    artists: ['OsamaSon', 'Glokk40Spaz', 'Ken Carson', 'Destroy Lonely', 'Yeat', 'LUCKI', 'Playboi Carti', 'Nettspend', 'Che',
+              'Lazer Dim 700', '2hollis', 'Homixide Gang', 'Summrs', 'Cochise', 'SoFaygo'] },
+  { key: 'edm10', label: '2010s EDM', years: [2010, 2019], genres: ['House/EDM'],
+    artists: ['Avicii', 'Calvin Harris', 'David Guetta', 'Swedish House Mafia', 'Zedd', 'Skrillex', 'Martin Garrix', 'Kygo',
+              'The Chainsmokers', 'Marshmello', 'Major Lazer', 'DJ Snake', 'Tiësto', 'deadmau5'] },
+  { key: 'y2k', label: '2000s Throwbacks', years: [2000, 2009] },
+  { key: 'pop10', label: '2010s Pop', years: [2010, 2019], genres: ['Pop'] },
+  { key: 'rap10', label: '2010s Rap', years: [2010, 2019], genres: ['Rap'] },
+  { key: 'rap20', label: '2020s Rap', years: [2020, 2099], genres: ['Rap'] },
+  { key: 'desi', label: 'Desi', tag: 'desi' },
+  { key: 'freak', label: '👅', tag: 'freak', title: 'Freak mode' },
+].map(p => {
+  const names = new Set((p.artists || []).map(norm));
+  const fits = s => s.year >= p.years[0] && s.year <= p.years[1]
+    && (!(p.artists || p.genres) || names.has(norm(s.artist)) || !!p.genres?.includes(s.genre || 'Pop'));
+  return { ...p, songs: p.tag ? SONGS.filter(s => tagged(s, p.tag)) : MAIN.filter(s => fits(s) && !tagged(s, 'desi')) };
+}).filter(p => p.songs.length);
+// The underground rappers get their own section in the artist list: the same names as their theme.
+const UNDERGROUND = new Set((PACKS.find(p => p.key === 'ug20')?.artists || []).map(norm));
+const groupOf = a => UNDERGROUND.has(norm(a)) ? 'Underground' : ARTIST_GENRE.get(a) || 'Pop';
 
 const prefs = {
   off: new Set(store.get('off', [])),             // artists switched off
   genresOff: new Set(store.get('genresOff', [])), // genres switched off
   years: store.get('years', [YEAR_MIN, YEAR_MAX]),
   hits: store.get('hits', true),
-  freak: store.get('freak', false),
+  pack: store.get('pack', store.get('freak', false) ? 'freak' : null),  // the theme in play, if any
+  // artists switched off inside each theme, kept apart from the normal picks: { themeKey: Set }
+  packOff: Object.fromEntries(Object.entries(store.get('packOff', {})).map(([k, v]) => [k, new Set(v)])),
+  // Phones and anything without a GPU start on the game that needs no model; Layers is one tap away.
+  game: store.get('game', null) ?? (navigator.gpu && !matchMedia('(pointer: coarse)').matches ? 'layers' : 'snip'),
+  artistView: store.get('artistView', 'sections'),  // the artist picker as folding sections or one scrolling list
+  loop: store.get('loop', false),
   akul: store.get('akul', false),
   akulUnlocked: store.get('akulUnlocked', false),
   theme: store.get('theme', 'dark'),
 };
 if (!THEMES.some(([key]) => key === prefs.theme)) prefs.theme = 'dark';  // e.g. the retired Light theme
+// A slider left at either end means "no limit", so it follows the pool when new songs widen it. `span` is
+// the pool's range when the choice was saved (browsers from before it was stored saw 1973 to 2025).
+const span = store.get('span', [1973, 2025]);
+if (prefs.years[0] <= span[0]) prefs.years[0] = YEAR_MIN;
+if (prefs.years[1] >= span[1]) prefs.years[1] = YEAR_MAX;
 prefs.years = [Math.max(YEAR_MIN, prefs.years[0]), Math.min(YEAR_MAX, prefs.years[1])];
+// Desi artists start switched off in the regular list, so runs don't fill up with songs some players don't know;
+// switch on the ones you want. Each browser remembers which artists it has seen, so this only happens the
+// first time an artist appears, and never undoes your own choice.
+{
+  const known = new Set(store.get('known', []));
+  for (const a of DESI_ONLY) if (!known.has(a)) prefs.off.add(a);
+  store.set('off', [...prefs.off]); store.set('known', ARTISTS);
+}
 function savePrefs() {
   store.set('off', [...prefs.off]); store.set('genresOff', [...prefs.genresOff]); store.set('years', prefs.years);
-  store.set('hits', prefs.hits); store.set('freak', prefs.freak); store.set('akul', prefs.akul); store.set('theme', prefs.theme);
+  store.set('hits', prefs.hits); store.set('pack', prefs.pack || ''); store.set('akul', prefs.akul); store.set('theme', prefs.theme);
+  store.set('game', prefs.game); store.set('loop', prefs.loop); store.set('span', [YEAR_MIN, YEAR_MAX]); store.set('artistView', prefs.artistView);
+  store.set('packOff', Object.fromEntries(Object.entries(prefs.packOff).map(([k, v]) => [k, [...v]]).filter(([, v]) => v.length)));
 }
-const mode = () => prefs.akul && prefs.akulUnlocked ? 'akul' : prefs.freak ? 'freak' : 'normal';
+const packOf = m => PACKS.find(p => p.key === m);
+const mode = () => prefs.akul && prefs.akulUnlocked ? 'akul' : packOf(prefs.pack)?.key ?? 'normal';
+const modeName = m => ({ normal: 'Normal', freak: '👅 Freak', akul: 'Akul' })[m] ?? packOf(m)?.label ?? m;
+const byName = (a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' });
+// The artist chips on the start screen: your own picks normally, or everyone in the theme you've chosen.
+const artistsFor = m => m === 'normal' ? ARTISTS : m === 'akul' ? [] : (packOf(m).artists_ ??= [...new Set(packOf(m).songs.map(s => s.artist))].sort(byName));
+const offFor = m => m === 'normal' ? prefs.off : (prefs.packOff[m] ??= new Set());
+// A theme's songs before its artist picks: tag themes are hand-picked, so they only follow the years.
+const packBase = p => p.songs.filter(s => p.tag ? inYears(s) : !prefs.hits || s.hit !== false);
 const inYears = s => s.year >= prefs.years[0] && s.year <= prefs.years[1];
 const passes = (s, { genre = true } = {}) =>
   inYears(s) && (!prefs.hits || s.hit !== false) && (!genre || !prefs.genresOff.has(s.genre || 'Pop'));
 function pool(m = mode()) {
   if (m === 'akul') return SONGS.filter(s => tagged(s, 'akul') && inYears(s));
-  if (m === 'freak') return SONGS.filter(s => tagged(s, 'freak') && inYears(s));
+  const p = packOf(m);
+  if (p) { const off = offFor(m); return packBase(p).filter(s => !off.has(s.artist)); }
   return MAIN.filter(s => passes(s) && ARTISTS.some(a => !prefs.off.has(a) && has(s, a)));
 }
 
@@ -864,23 +1111,52 @@ function draw(count, exclude = []) {
 }
 const unheardCount = list => { const h = new Set(heard()); return list.filter(s => !h.has(s.id)).length; };
 
-const bestKey = m => 'best.' + m;
+const bestKey = (m, game = 'layers') => 'best.' + m + (game === 'snip' ? '.snip' : '');
 if (store.get('best', null) != null && store.get(bestKey('normal'), null) == null) store.set(bestKey('normal'), store.get('best', 0));
-const bestFor = m => store.get(bestKey(m), 0);
+const bestFor = (m, game = prefs.game) => store.get(bestKey(m, game), 0);
 
 /* ---------- game state ---------- */
 let run = null;    // { mode, songs, idx, score, results, pool, prep[] }
 let round = null;  // { track, open[], muted[], paid, wrong[], done }
 const audibleNow = i => !!round && round.open[i] && !round.muted[i];
-const worth = () => Math.max(0, START_WORTH - PART_COST * round.paid - WRONG_COST * round.wrong.length);
+// Snippets: 10,000 for naming it from the first 0.1s, sliding down (steeply at first) to SNIP_FLOOR for the whole clip.
+const snipWorth = (t, dur) => Math.round((START_WORTH - (START_WORTH - SNIP_FLOOR) * Math.log(Math.max(t, 0.1) / 0.1) / Math.log(dur / 0.1)) / 10) * 10;
+const fmtSecs = t => `${+t.toFixed(1)}s`;
+const worth = () => Math.max(0, (round.limit != null ? snipWorth(round.limit, round.track.duration) : START_WORTH - PART_COST * round.paid)
+  - WRONG_COST * round.wrong.length);
 const nextPart = () => round.track.stems.findIndex((s, i) => !round.open[i] && s.audible);
+// The next snippet length, or null once the whole clip is unlocked.
+function nextStop() {
+  const d = round.track.duration;
+  return round.limit >= d ? null : SNIP_STOPS.find(s => s > round.limit + 1e-6 && s < d - 0.5) ?? d;
+}
+
+/* The first song of the next run is fetched (and split) ahead of time, while you're still on the
+   start or results screen, so pressing Start plays straight away. */
+let pre = null, preTimer;
+const runKey = () => JSON.stringify([prefs.game, mode(), [...offFor(mode())].sort(), [...prefs.genresOff].sort(), prefs.years, prefs.hits]);
+function newRun() {
+  const songs = draw(RUN_LENGTH);
+  return songs.length ? { key: runKey(), mode: mode(), game: prefs.game, songs, idx: 0, score: 0, results: [], pool: pool(), prep: [] } : null;  // pool: what the guess box searches
+}
+function warm() {
+  clearTimeout(preTimer);
+  preTimer = setTimeout(() => {
+    if (!$('game').hidden || !$('gate').hidden || (pre && pre.key === runKey() && !pre.failed)) return;
+    const mine = pre = newRun();
+    if (!mine) return;
+    ensurePrepared(mine, 0);
+    mine.prep[0].then(t => { if (t && pre === mine && $('game').hidden) setStatus('First song is ready.'); }, () => { mine.failed = true; });
+  }, 900);  // wait for the options to settle
+}
 
 function startRun() {
-  const songs = draw(RUN_LENGTH);
-  if (!songs.length) return;
+  clearTimeout(preTimer);
+  const ready = pre && pre.key === runKey() && !pre.failed ? pre : newRun();
+  pre = null;
+  if (!ready) return;
   audio().resume();
-  run = { mode: mode(), songs, idx: 0, score: 0, results: [], pool: pool() };  // pool: what the guess box searches
-  run.prep = [];
+  run = ready;
   show('game'); $('hud').hidden = false; applyLook();
   renderRoster(); loadSong();
 }
@@ -890,13 +1166,13 @@ function startRun() {
 function ensurePrepared(r, i) {
   if (i >= r.songs.length || r.prep[i]) return;
   const before = (i > 0 && r.prep[i - 1]) || Promise.resolve();
-  r.prep[i] = before.catch(() => {}).then(() => r === run ? prepareSlot(r, i) : null);
+  r.prep[i] = before.catch(() => {}).then(() => r === run || r === pre ? prepareSlot(r, i) : null);
   r.prep[i].catch(() => {});
 }
 
 async function prepareSlot(r, i) {
   for (let attempt = 0; ; attempt++) {
-    try { return await prepare(r.songs[i]); }
+    try { return await prepare(r.songs[i], r.game); }
     catch (err) {
       console.warn(err);
       const [swap] = draw(1, r.songs);
@@ -918,14 +1194,17 @@ async function loadSong() {
   catch (err) { if (mine === run) setStatus(`Couldn't load a song: ${err.message}. Check your connection and reload.`, true); return; }
   if (mine !== run || !track) return;
   markHeard(track.song.id);
-  round = { track, open: [false, false, false, false], muted: [false, false, false, false], paid: 0, wrong: [], done: false };
-  openNext(true);
+  const snip = run.game === 'snip';  // snippets have one lane, open from the start, and a length limit instead of layers
+  round = { track, open: track.stems.map(() => snip), muted: track.stems.map(() => false), paid: 0, wrong: [], done: false,
+            limit: snip ? SNIP_STOPS[0] : null };
+  if (!snip) openNext(true);
   player.track = track; player.offset = 0;
   $('busy').hidden = true;
   renderLanes(); renderTransport();
-  $('guess').value = '';
+  $('guess').value = ''; closeSuggest();
   if (matchMedia('(pointer: fine)').matches) $('guess').focus();  // on touch screens this would pop the keyboard up
-  play(0);
+  if (!snip) play(0);  // a snippet waits for you to press play, so you're ready for it
+  else renderTransport();
 }
 
 /* Open the next audible part (and any silent ones before it, for free). */
@@ -937,6 +1216,13 @@ function openNext(free) {
 }
 
 function addPart() {
+  if (round && !round.done && round.limit != null) {  // snippets: hear a longer piece, from the top
+    const to = nextStop();
+    if (to == null) return;
+    round.limit = to; round.paid++;
+    renderLanes(); renderTransport();
+    return play(0);
+  }
   if (!round || round.done || nextPart() < 0) return;
   openNext(false);
   applyGains(); renderLanes(); renderTransport();
@@ -952,9 +1238,10 @@ function guess(song) {
 
 function finish(won) {
   const earned = won ? worth() : 0;
+  const snip = round.limit != null, at = position();
   round.done = true; round.open.fill(true);
   run.score += earned;
-  run.results.push({ song: round.track.song, earned, won, layer: round.paid, wrong: round.wrong.length });
+  run.results.push({ song: round.track.song, earned, won, layer: snip ? null : round.paid, secs: snip ? round.limit : undefined, wrong: round.wrong.length });
 
   const s = round.track.song;
   $('verdict').textContent = won ? `Got it · +${fmt(earned)}` : 'Gave up · +0';
@@ -970,7 +1257,8 @@ function finish(won) {
   $('nextBtn').textContent = run.idx + 1 < run.songs.length ? 'Next song' : 'See results';
   $('guessing').hidden = true; $('answer').hidden = false; closeSuggest();
   applyGains(); renderHud(); renderLanes(); renderTransport();
-  if (!player.playing) play();
+  if (snip) play(at);  // carry on past the snippet into the rest of the clip
+  else if (!player.playing) play();
   if (won) confetti();
   $('nextBtn').focus();
 }
@@ -980,10 +1268,10 @@ function next() {
   run.prep[run.idx] = null;  // let the finished song's audio be freed
   run.idx++;
   if (run.idx < run.songs.length) return loadSong();
-  const max = run.songs.length * START_WORTH, prev = bestFor(run.mode), best = Math.max(prev, run.score);
-  store.set(bestKey(run.mode), best);
+  const max = run.songs.length * START_WORTH, prev = bestFor(run.mode, run.game), best = Math.max(prev, run.score);
+  store.set(bestKey(run.mode, run.game), best);
   $('total').textContent = fmt(run.score); $('totalMax').textContent = fmt(max);
-  $('rank').textContent = RANKS[run.mode].find(([min]) => run.score >= min)[1];
+  $('rank').textContent = (RANKS[run.mode] || RANKS.normal).find(([min]) => run.score >= min)[1];
   $('newBest').hidden = !(run.score > prev && run.score > 0);
   $('results').replaceChildren(...run.results.map(r => el('li', {},
     cover(r.song),
@@ -992,7 +1280,7 @@ function next() {
   $('bestNote').textContent = `Best: ${fmt(best)}`;
   recordRun(run);
   player.track = null; round = null; $('hud').hidden = true;
-  show('summary');
+  show('summary'); warm();
 }
 
 function goHome() {  // back to the start screen, abandoning any run in progress
@@ -1002,12 +1290,12 @@ function goHome() {  // back to the start screen, abandoning any run in progress
 
 /* ---------- stats: every finished run is kept in this browser ---------- */
 const dayKey = (d = new Date()) => d.toLocaleDateString('en-CA');  // local YYYY-MM-DD
-const MODE_NAMES = { normal: 'Normal', freak: '👅 Freak', akul: 'Akul' };
+const runName = r => modeName(r.mode) + (r.game === 'snip' ? ' · Snippets' : '');
 function recordRun(r) {
   const runs = store.get('runs', []);
   runs.push({
-    t: Date.now(), day: dayKey(), mode: r.mode, score: r.score, max: r.songs.length * START_WORTH,
-    songs: r.results.map(x => ({ id: x.song.id, title: x.song.title, artist: x.song.artist, won: x.won, layer: x.layer, wrong: x.wrong })),
+    t: Date.now(), day: dayKey(), mode: r.mode, game: r.game, score: r.score, max: r.songs.length * START_WORTH,
+    songs: r.results.map(x => ({ id: x.song.id, title: x.song.title, artist: x.song.artist, won: x.won, layer: x.layer, secs: x.secs, wrong: x.wrong })),
   });
   store.set('runs', runs.slice(-500));
 }
@@ -1039,11 +1327,12 @@ function renderStats() {
   $('statsEmpty').hidden = runs.length > 0; $('statsBody').hidden = !runs.length;
   if (!runs.length) return;
   const st = streaks(runs);
-  const bestIn = m => Math.max(bestFor(m), ...runs.filter(r => r.mode === m).map(r => r.score));
-  const bestAny = Math.max(...['normal', 'freak', 'akul'].map(bestIn));
+  const bestIn = m => Math.max(bestFor(m, 'layers'), bestFor(m, 'snip'), ...runs.filter(r => r.mode === m).map(r => r.score));
+  const modes = [...new Set(['normal', ...runs.map(r => r.mode)])];
+  const bestAny = Math.max(...modes.map(bestIn));
   const avg = Math.round(runs.reduce((a, r) => a + r.score, 0) / runs.length);
   const pct = songs.length ? Math.round(won.length / songs.length * 100) : 0;
-  const modeBests = ['freak', 'akul'].filter(m => bestIn(m)).map(m => `${MODE_NAMES[m]} ${fmt(bestIn(m))}`).join(' · ');
+  const modeBests = modes.filter(m => m !== 'normal' && bestIn(m)).slice(0, 3).map(m => `${modeName(m)} ${fmt(bestIn(m))}`).join(' · ');
   $('statTiles').replaceChildren(
     tile('Daily streak', `🔥 ${st.current}`, st.current ? (st.playedToday ? 'played today' : 'play today to keep it') : 'play a run to start one'),
     tile('Longest streak', `${st.longest}`, st.longest === 1 ? 'day' : 'days'),
@@ -1081,7 +1370,7 @@ function renderStats() {
   $('runChart').replaceChildren(...runs.slice(-20).map(r => {
     const col = el('i', { className: r.score ? '' : 'zero' });
     col.style.height = `${Math.max(1.5, r.score / (r.max || 50000) * 100)}%`;
-    col.dataset.tip = `${new Date(r.t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })} · ${MODE_NAMES[r.mode] || r.mode} · ${fmt(r.score)}`;
+    col.dataset.tip = `${new Date(r.t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })} · ${runName(r)} · ${fmt(r.score)}`;
     return col;
   }));
 
@@ -1092,7 +1381,7 @@ function renderStats() {
 
   $('recentRuns').tBodies[0].replaceChildren(...runs.slice(-10).reverse().map(r => el('tr', {},
     el('td', { textContent: new Date(r.t).toLocaleDateString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) }),
-    el('td', { textContent: MODE_NAMES[r.mode] || r.mode }),
+    el('td', { textContent: runName(r) }),
     el('td', { textContent: `${r.songs.filter(x => x.won).length}/${r.songs.length}` }),
     el('td', { className: 'num', textContent: fmt(r.score) }))));
 }
@@ -1111,7 +1400,7 @@ $('stats').addEventListener('pointerdown', showTip);  // touch screens have no h
 $('stats').addEventListener('pointerleave', () => { $('tip').hidden = true; });
 
 /* ---------- confetti for a correct guess (emoji confetti in Akul and Freak modes) ---------- */
-const CONFETTI_EMOJI = { akul: ['🍆', '🍑', '😩', '💦', '🫦'], freak: ['👅'] };
+const CONFETTI_EMOJI = { akul: ['🍆', '🍑', '😩', '💦', '🫦'], freak: ['👅'], desi: ['🪔', '🌼', '🌺', '✨', '🪷'] };
 function confetti() {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const canvas = $('confetti'), g = canvas.getContext('2d'), dpr = devicePixelRatio || 1;
@@ -1154,9 +1443,13 @@ function show(id) {
 function applyLook() {
   const m = run?.mode ?? mode();
   document.documentElement.dataset.theme = prefs.theme;
-  document.documentElement.dataset.mode = m === 'normal' ? '' : m;
+  document.documentElement.dataset.mode = ['freak', 'akul', 'desi'].includes(m) ? m : '';  // the modes with their own look
   $('modeTag').hidden = m === 'normal';
-  $('modeTag').textContent = m === 'akul' ? 'Akul mode' : 'Freak mode';
+  $('modeTag').textContent = ({ akul: 'Akul mode', freak: 'Freak mode', desi: 'Desi mode' })[m] ?? modeName(m);
+  if ((m === 'desi' || prefs.theme === 'desi') && !document.getElementById('desiFont')) {  // the title font, fetched only if the Desi look is used
+    document.head.append(Object.assign(document.createElement('link'),
+      { id: 'desiFont', rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Yatra+One&display=swap' }));
+  }
   if (round) renderLanes();
 }
 function cover(song) {  // small thumbnails: Apple's 100px artwork, Deezer's small cover
@@ -1165,10 +1458,10 @@ function cover(song) {  // small thumbnails: Apple's 100px artwork, Deezer's sma
 }
 function renderRoster() {
   // Normal runs list just the artists you picked (that have songs in this run's pool);
-  // Freak and Akul runs have no artist picks, so they list whoever is in the pool.
+  // themed runs have no artist picks, so they list whoever is in the pool.
   const names = run.mode === 'normal'
     ? ARTISTS.filter(a => !prefs.off.has(a) && run.pool.some(s => has(s, a)))
-    : [...new Set(run.pool.map(s => s.artist))].sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' }));
+    : [...new Set(run.pool.map(s => s.artist))].sort(byName);
   $('rosterList').replaceChildren(...names.map(name => el('li', {}, el('button', {
     textContent: name, title: `Show ${name} songs`,
     onclick: () => { $('guess').value = name; $('guess').focus(); updateSuggest(); },
@@ -1177,7 +1470,7 @@ function renderRoster() {
 function renderHud() {
   $('hudSong').textContent = `Song ${Math.min(run.idx + 1, run.songs.length)}/${run.songs.length}`;
   $('hudScore').textContent = fmt(run.score);
-  const best = bestFor(run.mode);
+  const best = bestFor(run.mode, run.game);
   $('hudBest').textContent = best ? `Best ${fmt(best)}` : '';
 }
 function renderTransport() {
@@ -1188,9 +1481,18 @@ function renderTransport() {
   $('playBtn').setAttribute('aria-label', player.playing ? 'Pause' : 'Play');
   $('playBtn').title = player.playing ? 'Pause (space)' : 'Play (space)';
   $('playBtn').disabled = $('restartBtn').disabled = !ready;
-  const i = ready && !round.done ? nextPart() : -1;
-  $('addBtn').hidden = i < 0;
-  if (i >= 0) $('addBtn').innerHTML = `Add ${PARTS[i].label.toLowerCase()} <small>−${fmt(PART_COST)}</small>`;
+  $('playBtn').classList.toggle('nudge', ready && !round.started);
+  $('loopBtn').setAttribute('aria-pressed', prefs.loop);
+  $('loopBtn').title = prefs.loop ? 'Loop is on' : 'Loop is off';
+  if (ready && !round.done && round.limit != null) {  // snippets: the button unlocks a longer piece
+    const to = nextStop(), d = round.track.duration;
+    $('addBtn').hidden = to == null;
+    if (to != null) $('addBtn').innerHTML = `${to >= d ? 'Hear it all' : `Hear ${fmtSecs(to)}`} <small>−${fmt(snipWorth(round.limit, d) - snipWorth(to, d))}</small>`;
+  } else {
+    const i = ready && !round.done ? nextPart() : -1;
+    $('addBtn').hidden = i < 0;
+    if (i >= 0) $('addBtn').innerHTML = `Add ${PARTS[i].label.toLowerCase()} <small>−${fmt(PART_COST)}</small>`;
+  }
   document.querySelector('.worth').hidden = !ready || round.done;
   if (ready) $('worth').textContent = fmt(worth());
 }
@@ -1202,25 +1504,28 @@ function renderWrong() {
   }));
 }
 function renderLanes() {
-  const lanes = $('lanes');
-  if (!lanes.children.length) {
-    PARTS.forEach((p, i) => {
+  const lanes = $('lanes'), spec = run?.game === 'snip' ? [{ key: 'other', label: 'Clip' }] : PARTS, solo = spec.length === 1;
+  if (lanes.children.length !== spec.length) {
+    lanes.replaceChildren(...spec.map((p, i) => {
       const lane = el('div', { className: 'lane' });
       lane.style.setProperty('--c', `var(--${p.key})`);
       lane.innerHTML = `<button class="tag"></button><div class="wave"><canvas></canvas></div>`;
       lane.firstChild.onclick = () => toggleMute(i);
-      lanes.append(lane);
-    });
+      return lane;
+    }));
+    lanes.classList.toggle('solo', solo);
   }
   const top = round ? Math.max(...round.track.stems.flatMap(s => [...s.peaks]), 0.01) : 1;
-  PARTS.forEach((p, i) => {
+  spec.forEach((p, i) => {
     const lane = lanes.children[i], stem = round?.track.stems[i];
     const open = !!round?.open[i];
     const state = !open ? 'locked' : !stem.audible ? 'silent' : round.muted[i] ? 'muted' : 'on';
     lane.dataset.state = state;
     const tag = lane.firstChild;
-    tag.disabled = state === 'locked' || state === 'silent';
-    tag.innerHTML = `${p.label}<i>${{ locked: 'locked', silent: 'silent here', muted: 'muted', on: 'on' }[state]}</i>`;
+    tag.disabled = solo || state === 'locked' || state === 'silent';
+    const note = solo && round ? (round.done ? 'whole clip' : `first ${fmtSecs(round.limit)}`)
+      : { locked: 'locked', silent: 'silent here', muted: 'muted', on: 'on' }[state];
+    tag.innerHTML = `${p.label}<i>${note}</i>`;
     tag.title = tag.disabled ? '' : 'Click to mute / unmute';
 
     const canvas = lane.querySelector('canvas'), dpr = devicePixelRatio || 1;
@@ -1229,13 +1534,16 @@ function renderLanes() {
     const g = canvas.getContext('2d');
     if (!open || !w) return;
     g.fillStyle = getComputedStyle(lane).getPropertyValue('--c');
-    g.globalAlpha = state === 'on' ? 1 : 0.25;
+    const alpha = state === 'on' ? 1 : 0.25;
+    // Snippets: only the part you can hear is lit; the rest of the clip is a faint outline.
+    const lit = solo && !round.done ? round.limit / round.track.duration : 1;
     // Bars span the full width so a bar's position matches the cursor's position at that moment.
     const n = Math.max(1, Math.floor(w / (3 * dpr))), bw = w / n, P = stem.peaks.length;
     for (let x = 0; x < n; x++) {
       let m = 0;
       for (let b = Math.floor(x * P / n), e = Math.max(b + 1, Math.floor((x + 1) * P / n)); b < e; b++) m = Math.max(m, stem.peaks[b]);
       const bh = Math.max(dpr, Math.sqrt(m / top) * h * 0.86);
+      g.globalAlpha = x === 0 || x / n < lit ? alpha : 0.16;
       g.fillRect(x * bw, (h - bh) / 2, bw - dpr, bh);
     }
   });
@@ -1253,23 +1561,38 @@ function updateSuggest() {
   const words = norm($('guess').value).split(' ').filter(Boolean);
   if (!words.length) return closeSuggest();
   matches = (run?.pool ?? SONGS).filter(s => words.every(w => s.hay.includes(w))).slice(0, 40);
-  cursor = 0;
+  const tried = s => !!round?.wrong.includes(s);
+  cursor = Math.max(0, matches.findIndex(s => !tried(s)));
   $('suggest').hidden = !matches.length;
   $('suggest').replaceChildren(...matches.map((s, i) => {
     const li = el('li', {}, cover(s), el('div', { className: 'songtext' }, s.title + ' ',
       el('span', { textContent: `${s.credit || s.artist} · ${s.year}` })));
     li.setAttribute('aria-selected', i === cursor);
+    li.classList.toggle('tried', tried(s));
     li.onmousedown = e => e.preventDefault();  // keep focus (and the keyboard) in the guess box
     li.onclick = () => choose(s);              // a tap, not the start of a scroll
     return li;
   }));
 }
-function choose(song) { $('guess').value = ''; closeSuggest(); guess(song); }
+// The list stays up until you clear the box, press Escape or get the song: clicking elsewhere (to add a
+// layer, mute one, scrub) doesn't close it, and after a wrong pick it's still there with that song struck out.
+function choose(song) {
+  if (round?.wrong.includes(song)) return;
+  guess(song);
+  if (round && !round.done) { const top = $('suggest').scrollTop; updateSuggest(); $('suggest').scrollTop = top; }
+}
 $('guess').addEventListener('input', updateSuggest);
-// Close the results on a tap elsewhere, not on blur: on phones, hiding the keyboard to see the list blurs the box.
-document.addEventListener('pointerdown', e => { if (!e.target.closest('.field')) closeSuggest(); });
+$('guess').addEventListener('focus', () => { if (!matches.length) updateSuggest(); });
+$('guess').addEventListener('click', () => { if (!matches.length) updateSuggest(); });
+// Phones stack everything in one column, where an open list pushes the waveforms off the screen. There a tap
+// elsewhere folds the list away (after the tap has done its job, so nothing moves under the finger); what
+// you typed stays, and tapping the box brings the same list back.
+const oneColumn = matchMedia('(max-width: 760px)');
+document.addEventListener('click', e => { if (oneColumn.matches && !e.target.closest('.field')) closeSuggest(); });
 $('guess').addEventListener('keydown', e => {
   if (e.key === 'Escape') return closeSuggest();
+  // Space in an empty guess box plays / pauses (a guess can't start with a space anyway).
+  if (e.key === ' ' && !$('guess').value && round) { e.preventDefault(); return player.playing ? pause() : play(); }
   if (!matches.length) return;
   if (e.key === 'Enter') { e.preventDefault(); return choose(matches[cursor]); }
   if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
@@ -1287,28 +1610,37 @@ function chip(label, count, pressed, onclick, extra = '') {
   return b;
 }
 function renderStart() {
-  const m = mode(), special = m !== 'normal';
+  const m = mode(), special = m !== 'normal', pack = packOf(m), snip = prefs.game === 'snip';
   savePrefs(); applyLook();
-  $('lede').textContent = LEDES[m];
-  $('artistOpt').hidden = $('hitsOpt').hidden = special;
-  $('genreOpt').hidden = m === 'akul';
-  $('genreAll').hidden = $('genreNone').hidden = special;
+  $('lede').textContent = LEDES[m] && special ? LEDES[m] + (snip ? ' Played as snippets: you start with a tenth of a second.' : '')
+    : snip ? LEDES.snip : LEDES.normal;
+  $('genreOpt').hidden = special;
+  $('artistOpt').hidden = m === 'akul';  // Akul is one artist
+  $('artistHead').textContent = pack ? `${pack.key === 'freak' ? 'Freak mode' : pack.label} artists` : 'Artists';
+  $('hitsOpt').hidden = m === 'akul' || !!pack?.tag;   // those pools are hand-picked already
+  $('yearOpt').hidden = !!pack?.years;                 // a decade theme sets its own years
+  $('packOpt').hidden = m === 'akul' || !PACKS.length;
+  $('packNone').hidden = !pack;
+
+  $('games').replaceChildren(...GAMES.map(([key, label]) => {
+    const b = el('button', { textContent: label, onclick: () => { prefs.game = key; renderStart(); } });
+    b.setAttribute('aria-pressed', prefs.game === key);
+    return b;
+  }));
+  $('gameHint').textContent = GAMES.find(([key]) => key === prefs.game)[2];
+  $('engineNote').hidden = snip;
+  $('gpuNote').hidden = snip || !cpuOnly;
+  if (!snip) warmEngine();
+  $('packs').replaceChildren(...PACKS.map(p => Object.assign(
+    chip(p.label, pool(p.key).length, pack === p, () => { prefs.pack = pack === p ? null : p.key; renderStart(); }, p.key === 'freak' ? 'freak' : 'pick'),
+    p.title ? { title: p.title, ariaLabel: p.title } : {})));
 
   // Counts show how many songs each chip covers, given the other filters.
   const byArtists = s => ARTISTS.some(a => !prefs.off.has(a) && has(s, a));
-  $('genres').replaceChildren(
-    ...GENRES.map(gname => chip(gname, special ? null : MAIN.filter(s => (s.genre || 'Pop') === gname && passes(s, { genre: false }) && byArtists(s)).length,
-      !special && !prefs.genresOff.has(gname), () => {
-        if (prefs.freak) { prefs.freak = false; prefs.genresOff.clear(); }
-        else prefs.genresOff.has(gname) ? prefs.genresOff.delete(gname) : prefs.genresOff.add(gname);
-        renderStart();
-      })),
-    Object.assign(chip('👅', SONGS.filter(s => tagged(s, 'freak') && inYears(s)).length, prefs.freak,
-      () => { prefs.freak = !prefs.freak; renderStart(); }, 'freak'), { title: 'Freak mode', ariaLabel: 'Freak mode' }));
-  const shown = visibleArtists();
-  $('artists').replaceChildren(...shown.map(name => chip(name, MAIN.filter(s => has(s, name) && passes(s)).length,
-    !prefs.off.has(name), () => { prefs.off.has(name) ? prefs.off.delete(name) : prefs.off.add(name); renderStart(); })));
-  $('artistEmpty').hidden = shown.length > 0;
+  $('genres').replaceChildren(...GENRES.map(gname => chip(gname,
+    MAIN.filter(s => (s.genre || 'Pop') === gname && passes(s, { genre: false }) && byArtists(s)).length,
+    !prefs.genresOff.has(gname), () => { prefs.genresOff.has(gname) ? prefs.genresOff.delete(gname) : prefs.genresOff.add(gname); renderStart(); })));
+  renderArtists(m, pack);
 
   $('yearFrom').value = prefs.years[0]; $('yearTo').value = prefs.years[1];
   $('yearLabel').textContent = prefs.years[0] === prefs.years[1] ? String(prefs.years[0]) : `${prefs.years[0]} – ${prefs.years[1]}`;
@@ -1338,18 +1670,90 @@ function renderStart() {
   $('startBest').textContent = best ? `Best${special ? ' in this mode' : ''}: ${fmt(best)}` : '';
   $('akulSwitch').hidden = !prefs.akulUnlocked;
   $('akulOn').checked = prefs.akul;
+  warm();
 }
+
+$('packNone').onclick = () => { prefs.pack = null; renderStart(); };
 
 $('genreAll').onclick = () => { prefs.genresOff.clear(); renderStart(); };
 $('genreNone').onclick = () => { GENRES.forEach(gname => prefs.genresOff.add(gname)); renderStart(); };
 // Typing in the artist search narrows the chips; "all" and "none" act on the artists shown.
+/* The artist chips, in one section per genre (Rap, R&B, Pop, EDM & House, Rock, Desi). Each section folds
+   away and says how many of its artists are on; searching opens the sections with matches. A short list
+   (most themes) is shown as plain chips. Which sections are open is remembered in this browser. */
+const openGroups = new Set(store.get('openGroups', []));
+/* List view: every artist (or every match) A to Z in one box you scroll, with a tick for on, their section
+   and their song count. Toggling one keeps the list where it was scrolled to, and keeps keyboard focus. */
+function renderArtistList(shown, off, count) {
+  const q = $('artistSearch').value.trim(), old = $('artists').querySelector('.alist');
+  const top = old && old.dataset.q === q ? old.scrollTop : 0;  // a new search starts at the top
+  const focused = document.activeElement?.closest?.('.arow')?.dataset.artist;
+  const rows = [];
+  let letter = '';
+  for (const name of [...shown].sort(byName)) {
+    const first = norm(name)[0]?.toUpperCase() || '#', L = /[A-Z]/.test(first) ? first : '#';
+    if (L !== letter) { letter = L; rows.push(el('li', { className: 'letter', textContent: L, ariaHidden: 'true' })); }
+    const g = groupOf(name);
+    const row = el('button', { type: 'button', className: 'arow', onclick: () => { off.has(name) ? off.delete(name) : off.add(name); renderStart(); } },
+      el('span', { className: 'box' }), el('span', { className: 'aname', textContent: name }),
+      el('span', { className: 'agen', textContent: GROUP_LABELS[g] || g }), el('span', { className: 'acount', textContent: count(name) }));
+    row.dataset.artist = name; row.setAttribute('aria-pressed', !off.has(name));
+    rows.push(el('li', {}, row));
+  }
+  $('artists').className = '';
+  if (!shown.length) return $('artists').replaceChildren();
+  const list = el('ul', { className: 'alist' }, ...rows);
+  list.dataset.q = q;
+  list.classList.toggle('onegroup', new Set(shown.map(groupOf)).size < 2);  // e.g. the Desi theme: no need to say so on every row
+  $('artists').replaceChildren(list);
+  list.scrollTop = top;
+  if (focused) list.querySelector(`.arow[data-artist="${CSS.escape(focused)}"]`)?.focus({ preventScroll: true });
+}
+function renderArtists(m, pack) {
+  const shown = visibleArtists(), off = offFor(m), base = pack ? packBase(pack) : null, searching = !!$('artistSearch').value.trim();
+  const count = name => pack ? base.filter(s => s.artist === name).length : MAIN.filter(s => has(s, name) && passes(s)).length;
+  const chipFor = name => chip(name, count(name), !off.has(name), () => { off.has(name) ? off.delete(name) : off.add(name); renderStart(); });
+  const all = artistsFor(m);
+  $('artistSearch').placeholder = `Search ${all.length} artists…`;
+  for (const b of $('artistView').children) b.setAttribute('aria-pressed', b.dataset.view === prefs.artistView);
+  if (prefs.artistView === 'list') return renderArtistList(shown, off, count);
+  $('artistEmpty').hidden = shown.length > 0;
+  const groups = GROUP_ORDER.map(g => ({ g, names: shown.filter(a => groupOf(a) === g) })).filter(x => x.names.length);
+  if (all.length <= 16 || groups.length < 2 && !searching) {
+    $('artists').className = 'chips';
+    return $('artists').replaceChildren(...shown.map(chipFor));
+  }
+  $('artists').className = 'agroups';
+  $('artists').replaceChildren(...groups.map(({ g, names }) => {
+    const inGroup = all.filter(a => groupOf(a) === g), on = inGroup.filter(a => !off.has(a));
+    const act = (label, fn) => el('button', { type: 'button', textContent: label, onclick: e => { e.preventDefault(); e.stopPropagation(); fn(); renderStart(); } });
+    const box = el('details', { className: 'agroup' },
+      el('summary', {},
+        el('span', { className: 'gname', textContent: GROUP_LABELS[g] || g }),
+        el('span', { className: 'gcount' + (on.length ? '' : ' none'), textContent: `${on.length}/${inGroup.length}` }),
+        el('span', { className: 'gpeek', textContent: (on.length ? on : inGroup).join(' · ') }),
+        el('span', { className: 'gacts' },
+          act('all', () => inGroup.forEach(a => off.delete(a))),
+          act('none', () => inGroup.forEach(a => off.add(a))))),
+      el('div', { className: 'chips' }, ...names.map(chipFor)));
+    box.open = searching || openGroups.has(g);
+    box.addEventListener('toggle', () => {
+      if (searching) return;
+      box.open ? openGroups.add(g) : openGroups.delete(g);
+      store.set('openGroups', [...openGroups]);
+    });
+    return box;
+  }));
+}
 function visibleArtists() {
   const q = norm($('artistSearch').value).trim();
-  return q ? ARTISTS.filter(a => norm(a).includes(q)) : ARTISTS;
+  const all = artistsFor(mode());
+  return q ? all.filter(a => norm(a).includes(q)) : all;
 }
 $('artistSearch').addEventListener('input', renderStart);
-$('allBtn').onclick = () => { visibleArtists().forEach(a => prefs.off.delete(a)); renderStart(); };
-$('noneBtn').onclick = () => { visibleArtists().forEach(a => prefs.off.add(a)); renderStart(); };
+for (const b of $('artistView').children) b.onclick = () => { prefs.artistView = b.dataset.view; renderStart(); };
+$('allBtn').onclick = () => { visibleArtists().forEach(a => offFor(mode()).delete(a)); renderStart(); };
+$('noneBtn').onclick = () => { visibleArtists().forEach(a => offFor(mode()).add(a)); renderStart(); };
 for (const [id, i] of [['yearFrom', 0], ['yearTo', 1]]) {
   Object.assign($(id), { min: YEAR_MIN, max: YEAR_MAX, step: 1 });
   $(id).addEventListener('input', () => {
@@ -1393,6 +1797,7 @@ $('addBtn').onclick = addPart;
 $('skipBtn').onclick = () => round && !round.done && finish(false);
 $('nextBtn').onclick = next;
 $('restartBtn').onclick = () => play(0);
+$('loopBtn').onclick = () => { prefs.loop = !prefs.loop; store.set('loop', prefs.loop); renderTransport(); };
 addEventListener('keydown', e => {
   if (e.code === 'Space' && !/INPUT|BUTTON/.test(e.target.tagName) && round) { e.preventDefault(); player.playing ? pause() : play(); }
 });
@@ -1404,7 +1809,6 @@ function boot() {
   renderStart();
   try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}  // iPhone: play even with the silent switch on
   if (!SONGS.length) setStatus('songs.js is missing or empty — run: python3 build_songs.py', true);
-  else engine().catch(err => setStatus(`Couldn't load the separation model: ${err.message}`, true));  // warm up while you pick options
 }
 $('gateForm').onsubmit = async e => {
   e.preventDefault();

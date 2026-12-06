@@ -19,7 +19,7 @@ SRC, OUT, PAGE = HERE / "songs.txt", HERE / "songs.js", HERE / "index.html"
 DELAY = 3.2  # Apple allows roughly 20 searches a minute
 BAD = re.compile(r"karaoke|tribute|\blive\b|remix|re-?recorded|instrumental|cover|"
                  r"made famous|acoustic|demo|(?<!radio )\bedit\b|mix\)|mix\]|version\)|version\]|sped up|slowed|a cappella|"
-                 r"\bdub\b|extended|club mix|\brmx\b|bootleg|rework|workout",
+                 r"\bdub\b|extended|club mix|\brmx\b|bootleg|rework|workout|mashup|medley|celebration mix",
                  re.I)
 # Albums that hold remixes, live sets or re-recordings rather than the original release.
 BAD_ALBUM = re.compile(r"remix|karaoke|tribute|\blive\b|workout|fitness|cardio|lullab|instrumental|made famous", re.I)
@@ -274,8 +274,8 @@ def pick(results, artist, title):
     hits = []
     for r in results:
         name = r.get("trackName", "")
-        if not r.get("previewUrl") or r.get("kind") != "song":
-            continue
+        if not r.get("previewUrl") or r.get("kind") != "song" or not r.get("releaseDate", "")[:4].isdigit():
+            continue  # no preview, not a song, or (rarely) no release date to take the year from
         if not credited(want_a, r.get("artistName", ""), name):
             continue
         if norm(core(name)) != want_t and norm(name) != norm(title):
